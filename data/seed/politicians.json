@@ -81720,7 +81720,7 @@
     "is_minister": false,
     "neutral_summary": "Bharatbhai Sutariya is the Member of Parliament for the Amreli constituency in Gujarat, in the 18th Lok Sabha (elected in the 2024 Indian general election). Current party affiliation: Bharatiya Janata Party.",
     "metrics": {
-      "attendance_pct": 95.5,
+      "attendance_pct": 95.7,
       "questions_asked": 9,
       "debates_participated": 3
     },
@@ -81751,10 +81751,10 @@
       },
       {
         "field_type": "attendance_pct",
-        "value": "95.5% (147 of 154 recorded sitting days signed)",
+        "value": "95.7% (156 of 163 recorded sitting days signed)",
         "source_url": "https://sansad.in/ls/members",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       },
       {
@@ -81762,7 +81762,7 @@
         "value": "9",
         "source_url": "https://sansad.in/ls/questions/questions-and-answers",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       },
       {
@@ -81770,7 +81770,7 @@
         "value": "3",
         "source_url": "https://sansad.in/ls/debates",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       }
     ],
@@ -82485,8 +82485,8 @@
     "is_minister": false,
     "neutral_summary": "Geniben Thakor is the Member of Parliament for the Banaskantha constituency in Gujarat, in the 18th Lok Sabha (elected in the 2024 Indian general election). Current party affiliation: Indian National Congress.",
     "metrics": {
-      "attendance_pct": 91.6,
-      "questions_asked": 110,
+      "attendance_pct": 92,
+      "questions_asked": 113,
       "debates_participated": 29
     },
     "facts": [
@@ -82529,19 +82529,26 @@
         "as_of": "2024 election affidavit"
       },
       {
+        "field_type": "age",
+        "value": "Born 19 November 1975 (age 51)",
+        "source_url": "https://www.wikidata.org/wiki/Q76519042",
+        "source_name": "Wikidata",
+        "retrieved_date": "2026-12-31"
+      },
+      {
         "field_type": "attendance_pct",
-        "value": "91.6% (141 of 154 recorded sitting days signed)",
+        "value": "92% (150 of 163 recorded sitting days signed)",
         "source_url": "https://sansad.in/ls/members",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       },
       {
         "field_type": "questions_asked",
-        "value": "110",
+        "value": "113",
         "source_url": "https://sansad.in/ls/questions/questions-and-answers",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       },
       {
@@ -82549,15 +82556,8 @@
         "value": "29",
         "source_url": "https://sansad.in/ls/debates",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
-      },
-      {
-        "field_type": "age",
-        "value": "Born 19 November 1975 (age 51)",
-        "source_url": "https://www.wikidata.org/wiki/Q76519042",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-12-31"
       }
     ],
     "active": true,
@@ -82765,8 +82765,8 @@
     "is_minister": false,
     "neutral_summary": "Parbhubhai Vasava is the Member of Parliament for the Bardoli constituency in Gujarat, in the 18th Lok Sabha (elected in the 2024 Indian general election). Current party affiliation: Bharatiya Janata Party.",
     "metrics": {
-      "attendance_pct": 81.8,
-      "questions_asked": 101,
+      "attendance_pct": 82.2,
+      "questions_asked": 111,
       "debates_participated": 12
     },
     "facts": [
@@ -82817,18 +82817,18 @@
       },
       {
         "field_type": "attendance_pct",
-        "value": "81.8% (126 of 154 recorded sitting days signed)",
+        "value": "82.2% (134 of 163 recorded sitting days signed)",
         "source_url": "https://sansad.in/ls/members",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       },
       {
         "field_type": "questions_asked",
-        "value": "101",
+        "value": "111",
         "source_url": "https://sansad.in/ls/questions/questions-and-answers",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       },
       {
@@ -82836,7 +82836,7 @@
         "value": "12",
         "source_url": "https://sansad.in/ls/debates",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       }
     ],
@@ -83049,8 +83049,8 @@
     "is_minister": false,
     "neutral_summary": "Mansukhbhai Vasava is the Member of Parliament for the Bharuch constituency in Gujarat, in the 18th Lok Sabha (elected in the 2024 Indian general election). Current party affiliation: Bharatiya Janata Party.",
     "metrics": {
-      "attendance_pct": 87,
-      "questions_asked": 54,
+      "attendance_pct": 87.7,
+      "questions_asked": 55,
       "debates_participated": 27
     },
     "facts": [
@@ -83101,18 +83101,18 @@
       },
       {
         "field_type": "attendance_pct",
-        "value": "87% (134 of 154 recorded sitting days signed)",
+        "value": "87.7% (143 of 163 recorded sitting days signed)",
         "source_url": "https://sansad.in/ls/members",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       },
       {
         "field_type": "questions_asked",
-        "value": "54",
+        "value": "55",
         "source_url": "https://sansad.in/ls/questions/questions-and-answers",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       },
       {
@@ -83120,7 +83120,7 @@
         "value": "27",
         "source_url": "https://sansad.in/ls/debates",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       }
     ],
@@ -172672,7 +172672,7 @@
         "value": "No register record - Council of Ministers members are exempt from signing (days marked \"NR\" in the official record)",
         "source_url": "https://sansad.in/ls/members",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       },
       {
@@ -172680,7 +172680,7 @@
         "value": "Exempt - ministers answer questions in the House; only private members table them",
         "source_url": "https://sansad.in/ls/questions/questions-and-answers",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       },
       {
@@ -172688,7 +172688,7 @@
         "value": "5",
         "source_url": "https://sansad.in/ls/debates",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       }
     ],
@@ -177738,14 +177738,6 @@
         "source_url": "https://www.wikidata.org/wiki/Q131325172",
         "source_name": "Wikidata",
         "retrieved_date": "2026-12-31"
-      },
-      {
-        "field_type": "education",
-        "value": "Graduate",
-        "source_url": "https://www.myneta.info/madhyapradesh2023/candidate.php?candidate_id=70",
-        "source_name": "MyNeta / ADR - 2023 assembly affidavit",
-        "retrieved_date": "2026-12-31",
-        "as_of": "2023 assembly election affidavit"
       }
     ],
     "active": true,
@@ -194156,7 +194148,7 @@
     "neutral_summary": "Balwant Wankhade is the Member of Parliament for the Amravati constituency in Maharashtra, in the 18th Lok Sabha (elected in the 2024 Indian general election). Current party affiliation: Indian National Congress.",
     "metrics": {
       "attendance_pct": 88.3,
-      "questions_asked": 142,
+      "questions_asked": 156,
       "debates_participated": 29
     },
     "facts": [
@@ -194199,19 +194191,26 @@
         "as_of": "2024 election affidavit"
       },
       {
+        "field_type": "age",
+        "value": "Born 2 July 1967 (age 59)",
+        "source_url": "https://www.wikidata.org/wiki/Q80868402",
+        "source_name": "Wikidata",
+        "retrieved_date": "2026-12-31"
+      },
+      {
         "field_type": "attendance_pct",
-        "value": "88.3% (136 of 154 recorded sitting days signed)",
+        "value": "88.3% (144 of 163 recorded sitting days signed)",
         "source_url": "https://sansad.in/ls/members",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       },
       {
         "field_type": "questions_asked",
-        "value": "142",
+        "value": "156",
         "source_url": "https://sansad.in/ls/questions/questions-and-answers",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       },
       {
@@ -194219,15 +194218,8 @@
         "value": "29",
         "source_url": "https://sansad.in/ls/debates",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
-      },
-      {
-        "field_type": "age",
-        "value": "Born 2 July 1967 (age 59)",
-        "source_url": "https://www.wikidata.org/wiki/Q80868402",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-12-31"
       }
     ],
     "active": true,
@@ -198160,7 +198152,7 @@
     "is_minister": false,
     "neutral_summary": "Pratibha Dhanorkar is the Member of Parliament for the Chandrapur constituency in Maharashtra, in the 18th Lok Sabha (elected in the 2024 Indian general election). Current party affiliation: Indian National Congress.",
     "metrics": {
-      "attendance_pct": 92.2,
+      "attendance_pct": 92.6,
       "questions_asked": 63,
       "debates_participated": 24
     },
@@ -198205,10 +198197,10 @@
       },
       {
         "field_type": "attendance_pct",
-        "value": "92.2% (142 of 154 recorded sitting days signed)",
+        "value": "92.6% (151 of 163 recorded sitting days signed)",
         "source_url": "https://sansad.in/ls/members",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       },
       {
@@ -198216,7 +198208,7 @@
         "value": "63",
         "source_url": "https://sansad.in/ls/questions/questions-and-answers",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       },
       {
@@ -198224,7 +198216,7 @@
         "value": "24",
         "source_url": "https://sansad.in/ls/debates",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       }
     ],
@@ -202268,8 +202260,8 @@
     "is_minister": false,
     "neutral_summary": "Smita Wagh is the Member of Parliament for the Jalgaon constituency in Maharashtra, in the 18th Lok Sabha (elected in the 2024 Indian general election). Current party affiliation: Bharatiya Janata Party.",
     "metrics": {
-      "attendance_pct": 96.8,
-      "questions_asked": 299,
+      "attendance_pct": 93.9,
+      "questions_asked": 313,
       "debates_participated": 48
     },
     "facts": [
@@ -202328,18 +202320,18 @@
       },
       {
         "field_type": "attendance_pct",
-        "value": "96.8% (149 of 154 recorded sitting days signed)",
+        "value": "93.9% (153 of 163 recorded sitting days signed)",
         "source_url": "https://sansad.in/ls/members",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       },
       {
         "field_type": "questions_asked",
-        "value": "299",
+        "value": "313",
         "source_url": "https://sansad.in/ls/questions/questions-and-answers",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       },
       {
@@ -202347,7 +202339,7 @@
         "value": "48",
         "source_url": "https://sansad.in/ls/debates",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       }
     ],
@@ -211241,8 +211233,8 @@
     "is_minister": false,
     "neutral_summary": "Ravindra Waikar is the Member of Parliament for the Mumbai North West constituency in Maharashtra, in the 18th Lok Sabha (elected in the 2024 Indian general election). Current party affiliation: Shiv Sena.",
     "metrics": {
-      "attendance_pct": 98.7,
-      "questions_asked": 243,
+      "attendance_pct": 98.8,
+      "questions_asked": 258,
       "debates_participated": 53
     },
     "facts": [
@@ -211285,19 +211277,26 @@
         "as_of": "2024 election affidavit"
       },
       {
+        "field_type": "age",
+        "value": "Born 18 January 1959 (age 67)",
+        "source_url": "https://www.wikidata.org/wiki/Q20716155",
+        "source_name": "Wikidata",
+        "retrieved_date": "2026-12-31"
+      },
+      {
         "field_type": "attendance_pct",
-        "value": "98.7% (152 of 154 recorded sitting days signed)",
+        "value": "98.8% (161 of 163 recorded sitting days signed)",
         "source_url": "https://sansad.in/ls/members",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       },
       {
         "field_type": "questions_asked",
-        "value": "243",
+        "value": "258",
         "source_url": "https://sansad.in/ls/questions/questions-and-answers",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       },
       {
@@ -211305,15 +211304,8 @@
         "value": "53",
         "source_url": "https://sansad.in/ls/debates",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
-      },
-      {
-        "field_type": "age",
-        "value": "Born 18 January 1959 (age 67)",
-        "source_url": "https://www.wikidata.org/wiki/Q20716155",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-12-31"
       }
     ],
     "active": true,
@@ -213009,8 +213001,8 @@
     "is_minister": false,
     "neutral_summary": "Rajabhau Waje is the Member of Parliament for the Nashik constituency in Maharashtra, in the 18th Lok Sabha (elected in the 2024 Indian general election). Current party affiliation: Shiv Sena (Uddhav Balasaheb Thackeray).",
     "metrics": {
-      "attendance_pct": 94.2,
-      "questions_asked": 78,
+      "attendance_pct": 94.5,
+      "questions_asked": 83,
       "debates_participated": 31
     },
     "facts": [
@@ -213062,18 +213054,18 @@
       },
       {
         "field_type": "attendance_pct",
-        "value": "94.2% (145 of 154 recorded sitting days signed)",
+        "value": "94.5% (154 of 163 recorded sitting days signed)",
         "source_url": "https://sansad.in/ls/members",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       },
       {
         "field_type": "questions_asked",
-        "value": "78",
+        "value": "83",
         "source_url": "https://sansad.in/ls/questions/questions-and-answers",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       },
       {
@@ -213081,7 +213073,7 @@
         "value": "31",
         "source_url": "https://sansad.in/ls/debates",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       }
     ],
@@ -219336,8 +219328,8 @@
     "is_minister": false,
     "neutral_summary": "Bhausaheb Wakchaure is the Member of Parliament for the Shirdi constituency in Maharashtra, in the 18th Lok Sabha (elected in the 2024 Indian general election). Elected in 2024 as Shiv Sena (UBT); current party: Shiv Sena.",
     "metrics": {
-      "attendance_pct": 90.9,
-      "questions_asked": 152,
+      "attendance_pct": 91.4,
+      "questions_asked": 159,
       "debates_participated": 13
     },
     "facts": [
@@ -219380,19 +219372,26 @@
         "as_of": "2024 election affidavit"
       },
       {
+        "field_type": "age",
+        "value": "Born 4 January 1950 (age 76)",
+        "source_url": "https://www.wikidata.org/wiki/Q4901483",
+        "source_name": "Wikidata",
+        "retrieved_date": "2026-12-31"
+      },
+      {
         "field_type": "attendance_pct",
-        "value": "90.9% (140 of 154 recorded sitting days signed)",
+        "value": "91.4% (149 of 163 recorded sitting days signed)",
         "source_url": "https://sansad.in/ls/members",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       },
       {
         "field_type": "questions_asked",
-        "value": "152",
+        "value": "159",
         "source_url": "https://sansad.in/ls/questions/questions-and-answers",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       },
       {
@@ -219400,15 +219399,8 @@
         "value": "13",
         "source_url": "https://sansad.in/ls/debates",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
-      },
-      {
-        "field_type": "age",
-        "value": "Born 4 January 1950 (age 76)",
-        "source_url": "https://www.wikidata.org/wiki/Q4901483",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-12-31"
       }
     ],
     "active": true,
@@ -259864,40 +259856,7 @@
     "is_minister": false,
     "neutral_summary": "V. Karthikeyan is the Member of the Legislative Assembly (MLA) for the Nellithope constituency in Puducherry. Current party affiliation: Dravida Munnetra Kazhagam.",
     "metrics": {},
-    "facts": [
-      {
-        "field_type": "assets_total",
-        "value": "₹5,60,79,827 (~5 Crore)",
-        "source_url": "https://www.myneta.info/Puducherry2026/candidate.php?candidate_id=52",
-        "source_name": "MyNeta / ADR - 2026 assembly affidavit",
-        "retrieved_date": "2026-12-31",
-        "as_of": "2026 assembly election affidavit"
-      },
-      {
-        "field_type": "liabilities_total",
-        "value": "₹1,95,54,130 (~1 Crore)",
-        "source_url": "https://www.myneta.info/Puducherry2026/candidate.php?candidate_id=52",
-        "source_name": "MyNeta / ADR - 2026 assembly affidavit",
-        "retrieved_date": "2026-12-31",
-        "as_of": "2026 assembly election affidavit"
-      },
-      {
-        "field_type": "criminal_cases_declared",
-        "value": "7",
-        "source_url": "https://www.myneta.info/Puducherry2026/candidate.php?candidate_id=52",
-        "source_name": "MyNeta / ADR - 2026 assembly affidavit",
-        "retrieved_date": "2026-12-31",
-        "as_of": "2026 assembly election affidavit"
-      },
-      {
-        "field_type": "education",
-        "value": "Others",
-        "source_url": "https://www.myneta.info/Puducherry2026/candidate.php?candidate_id=52",
-        "source_name": "MyNeta / ADR - 2026 assembly affidavit",
-        "retrieved_date": "2026-12-31",
-        "as_of": "2026 assembly election affidavit"
-      }
-    ],
+    "facts": [],
     "active": true,
     "generated": true,
     "identity_source": {
@@ -260417,8 +260376,8 @@
     "is_minister": false,
     "neutral_summary": "V. Vaithilingam is the Member of Parliament for the Puducherry constituency in Puducherry, in the 18th Lok Sabha (elected in the 2024 Indian general election). Current party affiliation: Indian National Congress.",
     "metrics": {
-      "attendance_pct": 79.2,
-      "questions_asked": 70,
+      "attendance_pct": 80.4,
+      "questions_asked": 77,
       "debates_participated": 13
     },
     "facts": [
@@ -260483,18 +260442,18 @@
       },
       {
         "field_type": "attendance_pct",
-        "value": "79.2% (122 of 154 recorded sitting days signed)",
+        "value": "80.4% (131 of 163 recorded sitting days signed)",
         "source_url": "https://sansad.in/ls/members",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       },
       {
         "field_type": "questions_asked",
-        "value": "70",
+        "value": "77",
         "source_url": "https://sansad.in/ls/questions/questions-and-answers",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       },
       {
@@ -260502,7 +260461,7 @@
         "value": "13",
         "source_url": "https://sansad.in/ls/debates",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       }
     ],
@@ -298578,8 +298537,8 @@
     "is_minister": false,
     "neutral_summary": "Tamizhachi Thangapandian is the Member of Parliament for the Chennai South constituency in Tamil Nadu, in the 18th Lok Sabha (elected in the 2024 Indian general election). Current party affiliation: Dravida Munnetra Kazhagam.",
     "metrics": {
-      "attendance_pct": 82.5,
-      "questions_asked": 167,
+      "attendance_pct": 82.8,
+      "questions_asked": 175,
       "debates_participated": 49
     },
     "facts": [
@@ -298637,18 +298596,18 @@
       },
       {
         "field_type": "attendance_pct",
-        "value": "82.5% (127 of 154 recorded sitting days signed)",
+        "value": "82.8% (135 of 163 recorded sitting days signed)",
         "source_url": "https://sansad.in/ls/members",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       },
       {
         "field_type": "questions_asked",
-        "value": "167",
+        "value": "175",
         "source_url": "https://sansad.in/ls/questions/questions-and-answers",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       },
       {
@@ -298656,7 +298615,7 @@
         "value": "49",
         "source_url": "https://sansad.in/ls/debates",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       }
     ],
@@ -299057,8 +299016,8 @@
     "is_minister": false,
     "neutral_summary": "Thol. Thirumavalavan is the Member of Parliament for the Chidambaram constituency in Tamil Nadu, in the 18th Lok Sabha (elected in the 2024 Indian general election). Current party affiliation: Viduthalai Chiruthaigal Katchi.",
     "metrics": {
-      "attendance_pct": 64.9,
-      "questions_asked": 124,
+      "attendance_pct": 65.6,
+      "questions_asked": 128,
       "debates_participated": 18
     },
     "facts": [
@@ -299116,18 +299075,18 @@
       },
       {
         "field_type": "attendance_pct",
-        "value": "64.9% (100 of 154 recorded sitting days signed)",
+        "value": "65.6% (107 of 163 recorded sitting days signed)",
         "source_url": "https://sansad.in/ls/members",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       },
       {
         "field_type": "questions_asked",
-        "value": "124",
+        "value": "128",
         "source_url": "https://sansad.in/ls/questions/questions-and-answers",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       },
       {
@@ -299135,7 +299094,7 @@
         "value": "18",
         "source_url": "https://sansad.in/ls/debates",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       }
     ],
@@ -302617,8 +302576,8 @@
     "is_minister": false,
     "neutral_summary": "Vijay Vasanth is the Member of Parliament for the Kanniyakumari constituency in Tamil Nadu, in the 18th Lok Sabha (elected in the 2024 Indian general election). Current party affiliation: Indian National Congress.",
     "metrics": {
-      "attendance_pct": 91.6,
-      "questions_asked": 193,
+      "attendance_pct": 92,
+      "questions_asked": 200,
       "debates_participated": 32
     },
     "facts": [
@@ -302669,18 +302628,18 @@
       },
       {
         "field_type": "attendance_pct",
-        "value": "91.6% (141 of 154 recorded sitting days signed)",
+        "value": "92% (150 of 163 recorded sitting days signed)",
         "source_url": "https://sansad.in/ls/members",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       },
       {
         "field_type": "questions_asked",
-        "value": "193",
+        "value": "200",
         "source_url": "https://sansad.in/ls/questions/questions-and-answers",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       },
       {
@@ -302688,7 +302647,7 @@
         "value": "32",
         "source_url": "https://sansad.in/ls/debates",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       }
     ],
@@ -315074,8 +315033,8 @@
     "is_minister": false,
     "neutral_summary": "Thanga Tamil Selvan is the Member of Parliament for the Theni constituency in Tamil Nadu, in the 18th Lok Sabha (elected in the 2024 Indian general election). Current party affiliation: Dravida Munnetra Kazhagam.",
     "metrics": {
-      "attendance_pct": 81.2,
-      "questions_asked": 106,
+      "attendance_pct": 82.2,
+      "questions_asked": 115,
       "debates_participated": 21
     },
     "facts": [
@@ -315126,18 +315085,18 @@
       },
       {
         "field_type": "attendance_pct",
-        "value": "81.2% (125 of 154 recorded sitting days signed)",
+        "value": "82.2% (134 of 163 recorded sitting days signed)",
         "source_url": "https://sansad.in/ls/members",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       },
       {
         "field_type": "questions_asked",
-        "value": "106",
+        "value": "115",
         "source_url": "https://sansad.in/ls/questions/questions-and-answers",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       },
       {
@@ -315145,7 +315104,7 @@
         "value": "21",
         "source_url": "https://sansad.in/ls/debates",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       }
     ],
@@ -317173,8 +317132,8 @@
     "is_minister": false,
     "neutral_summary": "Durai Vaiyapuri is the Member of Parliament for the Tiruchirappalli constituency in Tamil Nadu, in the 18th Lok Sabha (elected in the 2024 Indian general election). Current party affiliation: Marumalarchi Dravida Munnetra Kazhagam.",
     "metrics": {
-      "attendance_pct": 85.1,
-      "questions_asked": 101,
+      "attendance_pct": 85.3,
+      "questions_asked": 107,
       "debates_participated": 21
     },
     "facts": [
@@ -317218,18 +317177,18 @@
       },
       {
         "field_type": "attendance_pct",
-        "value": "85.1% (131 of 154 recorded sitting days signed)",
+        "value": "85.3% (139 of 163 recorded sitting days signed)",
         "source_url": "https://sansad.in/ls/members",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       },
       {
         "field_type": "questions_asked",
-        "value": "101",
+        "value": "107",
         "source_url": "https://sansad.in/ls/questions/questions-and-answers",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       },
       {
@@ -317237,7 +317196,7 @@
         "value": "21",
         "source_url": "https://sansad.in/ls/debates",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       }
     ],
@@ -356631,7 +356590,7 @@
     "is_minister": false,
     "neutral_summary": "Anoop Pradhan is the Member of Parliament for the Hathras constituency in Uttar Pradesh, in the 18th Lok Sabha (elected in the 2024 Indian general election). Current party affiliation: Bharatiya Janata Party.",
     "metrics": {
-      "attendance_pct": 96.8,
+      "attendance_pct": 96.9,
       "questions_asked": 69,
       "debates_participated": 13
     },
@@ -356669,10 +356628,10 @@
       },
       {
         "field_type": "attendance_pct",
-        "value": "96.8% (149 of 154 recorded sitting days signed)",
+        "value": "96.9% (158 of 163 recorded sitting days signed)",
         "source_url": "https://sansad.in/ls/members",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       },
       {
@@ -356680,7 +356639,7 @@
         "value": "69",
         "source_url": "https://sansad.in/ls/questions/questions-and-answers",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       },
       {
@@ -356688,7 +356647,7 @@
         "value": "13",
         "source_url": "https://sansad.in/ls/debates",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       }
     ],
@@ -370959,7 +370918,7 @@
     "neutral_summary": "Ruchi Veera is the Member of Parliament for the Moradabad constituency in Uttar Pradesh, in the 18th Lok Sabha (elected in the 2024 Indian general election). Current party affiliation: Samajwadi Party.",
     "metrics": {
       "attendance_pct": 100,
-      "questions_asked": 106,
+      "questions_asked": 116,
       "debates_participated": 22
     },
     "facts": [
@@ -371017,18 +370976,18 @@
       },
       {
         "field_type": "attendance_pct",
-        "value": "100% (154 of 154 recorded sitting days signed)",
+        "value": "100% (163 of 163 recorded sitting days signed)",
         "source_url": "https://sansad.in/ls/members",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       },
       {
         "field_type": "questions_asked",
-        "value": "106",
+        "value": "116",
         "source_url": "https://sansad.in/ls/questions/questions-and-answers",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       },
       {
@@ -371036,7 +370995,7 @@
         "value": "22",
         "source_url": "https://sansad.in/ls/debates",
         "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
+        "retrieved_date": "2026-12-31",
         "as_of": "18th Lok Sabha, all sessions to date"
       }
     ],
