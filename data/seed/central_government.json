@@ -721,22 +721,6 @@
     "politicianId": "ramdas-athawale-rs-mh"
   },
   {
-    "id": "b-l-verma",
-    "rank": "MoS",
-    "name": "B. L. Verma",
-    "party": "BJP",
-    "portfolios": [
-      "Social Justice and Empowerment",
-      "Consumer Affairs, Food and Public Distribution"
-    ],
-    "house": "Rajya Sabha",
-    "state": "Uttar Pradesh",
-    "source_url": "https://en.wikipedia.org/wiki/Third_Modi_ministry",
-    "source_name": "Wikipedia - Third Modi ministry",
-    "retrieved_date": "2026-07-14",
-    "politicianId": "banwari-lal-verma-rs-up"
-  },
-  {
     "id": "ram-nath-thakur",
     "rank": "MoS",
     "name": "Ram Nath Thakur",

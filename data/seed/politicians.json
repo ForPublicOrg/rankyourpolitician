@@ -110120,83 +110120,6 @@
     }
   },
   {
-    "id": "rampur-ac-hp-nand-lal",
-    "name": "Nand Lal",
-    "party": "Indian National Congress",
-    "house": "Vidhan Sabha",
-    "state": "Himachal Pradesh",
-    "stateCode": "HP",
-    "constituencyId": "ac-hp-rampur",
-    "constituencyName": "Rampur",
-    "constituencyType": "AC",
-    "districts": [
-      "Shimla"
-    ],
-    "current_position": "Member of the Legislative Assembly, Himachal Pradesh",
-    "is_minister": false,
-    "neutral_summary": "Nand Lal is the Member of the Legislative Assembly (MLA) for the Rampur constituency in Himachal Pradesh. Current party affiliation: Indian National Congress.",
-    "metrics": {},
-    "facts": [
-      {
-        "field_type": "age",
-        "value": "Born 16 April 1954 (age 72)",
-        "source_url": "https://www.wikidata.org/wiki/Q106946618",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-07-14"
-      },
-      {
-        "field_type": "assets_total",
-        "value": "₹2,85,45,011 (~2 Crore)",
-        "source_url": "https://www.myneta.info/himachalpradesh2022/candidate.php?candidate_id=220",
-        "source_name": "MyNeta / ADR - 2022 assembly affidavit",
-        "retrieved_date": "2026-07-14",
-        "as_of": "2022 assembly election affidavit"
-      },
-      {
-        "field_type": "liabilities_total",
-        "value": "₹14,34,148 (~14 Lacs)",
-        "source_url": "https://www.myneta.info/himachalpradesh2022/candidate.php?candidate_id=220",
-        "source_name": "MyNeta / ADR - 2022 assembly affidavit",
-        "retrieved_date": "2026-07-14",
-        "as_of": "2022 assembly election affidavit"
-      },
-      {
-        "field_type": "criminal_cases_declared",
-        "value": "4",
-        "source_url": "https://www.myneta.info/himachalpradesh2022/candidate.php?candidate_id=220",
-        "source_name": "MyNeta / ADR - 2022 assembly affidavit",
-        "retrieved_date": "2026-07-14",
-        "as_of": "2022 assembly election affidavit"
-      },
-      {
-        "field_type": "education",
-        "value": "Post Graduate",
-        "source_url": "https://www.myneta.info/himachalpradesh2022/candidate.php?candidate_id=220",
-        "source_name": "MyNeta / ADR - 2022 assembly affidavit",
-        "retrieved_date": "2026-07-14",
-        "as_of": "2022 assembly election affidavit"
-      }
-    ],
-    "active": true,
-    "generated": true,
-    "identity_source": {
-      "url": "https://en.wikipedia.org/wiki/14th_Himachal_Pradesh_Assembly",
-      "name": "Wikipedia - 14th Himachal Pradesh Assembly (ECI results)",
-      "retrieved_date": "2026-07-14"
-    },
-    "wikidata_qid": "Q106946618",
-    "photo_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Nandlal%20mla%20rampur%20bushahr.jpg?width=400",
-    "photo_license": "CC BY-SA 4.0 · Wikimedia Commons",
-    "contact": {
-      "emails": [
-        "nand.lal15@nic.in"
-      ],
-      "source_url": "https://hpvs.neva.gov.in/Member/Details/76?AssemblyID=14",
-      "source_name": "Himachal Pradesh Vidhan Sabha - NeVA portal (official)",
-      "retrieved_date": "2026-07-17"
-    }
-  },
-  {
     "id": "rohru-ac-hp-mohan-lal-brakta",
     "name": "Mohan Lal Brakta",
     "party": "Indian National Congress",
@@ -111544,81 +111467,6 @@
       "retrieved_date": "2026-07-14"
     },
     "wikidata_qid": "Q130553556"
-  },
-  {
-    "id": "anantnag-ac-jk-peerzada-mohammad-syed",
-    "name": "Peerzada Mohammad Syed",
-    "party": "Indian National Congress",
-    "house": "Vidhan Sabha",
-    "state": "Jammu & Kashmir",
-    "stateCode": "JK",
-    "constituencyId": "ac-jk-anantnag",
-    "constituencyName": "Anantnag",
-    "constituencyType": "AC",
-    "districts": [
-      "Anantnag"
-    ],
-    "current_position": "Member of the Legislative Assembly, Jammu & Kashmir",
-    "is_minister": false,
-    "neutral_summary": "Peerzada Mohammad Syed is the Member of the Legislative Assembly (MLA) for the Anantnag constituency in Jammu & Kashmir. Current party affiliation: Indian National Congress.",
-    "metrics": {},
-    "facts": [
-      {
-        "field_type": "profession",
-        "value": "politician",
-        "source_url": "https://www.wikidata.org/wiki/Q130466413",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-07-14"
-      },
-      {
-        "field_type": "assets_total",
-        "value": "₹5,29,48,824 (~5 Crore)",
-        "source_url": "https://www.myneta.info/jammukashmir2024/candidate.php?candidate_id=217",
-        "source_name": "MyNeta / ADR - 2024 assembly affidavit",
-        "retrieved_date": "2026-07-14",
-        "as_of": "2024 assembly election affidavit"
-      },
-      {
-        "field_type": "liabilities_total",
-        "value": "₹30,00,000 (~30 Lacs)",
-        "source_url": "https://www.myneta.info/jammukashmir2024/candidate.php?candidate_id=217",
-        "source_name": "MyNeta / ADR - 2024 assembly affidavit",
-        "retrieved_date": "2026-07-14",
-        "as_of": "2024 assembly election affidavit"
-      },
-      {
-        "field_type": "criminal_cases_declared",
-        "value": "0",
-        "source_url": "https://www.myneta.info/jammukashmir2024/candidate.php?candidate_id=217",
-        "source_name": "MyNeta / ADR - 2024 assembly affidavit",
-        "retrieved_date": "2026-07-14",
-        "as_of": "2024 assembly election affidavit"
-      },
-      {
-        "field_type": "education",
-        "value": "Graduate Professional",
-        "source_url": "https://www.myneta.info/jammukashmir2024/candidate.php?candidate_id=217",
-        "source_name": "MyNeta / ADR - 2024 assembly affidavit",
-        "retrieved_date": "2026-07-14",
-        "as_of": "2024 assembly election affidavit"
-      }
-    ],
-    "active": true,
-    "generated": true,
-    "identity_source": {
-      "url": "https://en.wikipedia.org/wiki/13th_Jammu_and_Kashmir_Assembly",
-      "name": "Wikipedia - 13th Jammu and Kashmir Assembly (ECI results)",
-      "retrieved_date": "2026-07-14"
-    },
-    "wikidata_qid": "Q130466413",
-    "contact": {
-      "emails": [
-        "peerzadamohdsyed@gmail.com"
-      ],
-      "source_url": "https://jkla.neva.gov.in/Member/Details/74?AssemblyID=1",
-      "source_name": "Jammu & Kashmir Legislative Assembly, National e-Vidhan (NeVA) portal (official)",
-      "retrieved_date": "2026-07-17"
-    }
   },
   {
     "id": "anantnag-west-ac-jk-abdul-majeed-bhat",
@@ -119960,81 +119808,6 @@
       "retrieved_date": "2026-07-14"
     },
     "wikidata_qid": "Q131311384"
-  },
-  {
-    "id": "chaibasa-ac-jh-deepak-birua",
-    "name": "Deepak Birua",
-    "party": "Jharkhand Mukti Morcha",
-    "house": "Vidhan Sabha",
-    "state": "Jharkhand",
-    "stateCode": "JH",
-    "constituencyId": "ac-jh-chaibasa",
-    "constituencyName": "Chaibasa",
-    "constituencyType": "AC",
-    "districts": [
-      "Pachim Singhbhum"
-    ],
-    "current_position": "Member of the Legislative Assembly, Jharkhand",
-    "is_minister": false,
-    "neutral_summary": "Deepak Birua is the Member of the Legislative Assembly (MLA) for the Chaibasa constituency in Jharkhand. Current party affiliation: Jharkhand Mukti Morcha.",
-    "metrics": {},
-    "facts": [
-      {
-        "field_type": "profession",
-        "value": "politician",
-        "source_url": "https://www.wikidata.org/wiki/Q113547139",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-07-14"
-      },
-      {
-        "field_type": "assets_total",
-        "value": "₹3,12,34,358 (~3 Crore)",
-        "source_url": "https://www.myneta.info/jharkhand2024/candidate.php?candidate_id=139",
-        "source_name": "MyNeta / ADR - 2024 assembly affidavit",
-        "retrieved_date": "2026-07-14",
-        "as_of": "2024 assembly election affidavit"
-      },
-      {
-        "field_type": "liabilities_total",
-        "value": "₹0",
-        "source_url": "https://www.myneta.info/jharkhand2024/candidate.php?candidate_id=139",
-        "source_name": "MyNeta / ADR - 2024 assembly affidavit",
-        "retrieved_date": "2026-07-14",
-        "as_of": "2024 assembly election affidavit"
-      },
-      {
-        "field_type": "criminal_cases_declared",
-        "value": "0",
-        "source_url": "https://www.myneta.info/jharkhand2024/candidate.php?candidate_id=139",
-        "source_name": "MyNeta / ADR - 2024 assembly affidavit",
-        "retrieved_date": "2026-07-14",
-        "as_of": "2024 assembly election affidavit"
-      },
-      {
-        "field_type": "education",
-        "value": "Graduate",
-        "source_url": "https://www.myneta.info/jharkhand2024/candidate.php?candidate_id=139",
-        "source_name": "MyNeta / ADR - 2024 assembly affidavit",
-        "retrieved_date": "2026-07-14",
-        "as_of": "2024 assembly election affidavit"
-      }
-    ],
-    "active": true,
-    "generated": true,
-    "identity_source": {
-      "url": "https://en.wikipedia.org/wiki/6th_Jharkhand_Assembly",
-      "name": "Wikipedia - 6th Jharkhand Assembly (ECI results)",
-      "retrieved_date": "2026-07-14"
-    },
-    "wikidata_qid": "Q113547139",
-    "contact": {
-      "emails": [
-        "deepakbirua0101@gmail.com"
-      ],
-      "source_url": "https://jhla.neva.gov.in/Member/Details/176?AssemblyID=6",
-      "source_name": "Jharkhand Vidhan Sabha - NeVA (National eVidhan Application) portal (official)",
-      "retrieved_date": "2026-07-17"
-    }
   },
   {
     "id": "chakradharpur-ac-jh-sukhram-oraon",
@@ -258294,96 +258067,6 @@
     }
   },
   {
-    "id": "amritsar-west-ac-pb-jasbir-singh-sandhu",
-    "name": "Jasbir Singh Sandhu",
-    "party": "Aam Aadmi Party",
-    "house": "Vidhan Sabha",
-    "state": "Punjab",
-    "stateCode": "PB",
-    "constituencyId": "ac-pb-amritsar-west",
-    "constituencyName": "Amritsar West",
-    "constituencyType": "AC",
-    "districts": [
-      "Amritsar"
-    ],
-    "current_position": "Member of the Legislative Assembly, Punjab",
-    "is_minister": false,
-    "neutral_summary": "Jasbir Singh Sandhu is the Member of the Legislative Assembly (MLA) for the Amritsar West constituency in Punjab. Current party affiliation: Aam Aadmi Party.",
-    "metrics": {},
-    "facts": [
-      {
-        "field_type": "profession",
-        "value": "politician",
-        "source_url": "https://www.wikidata.org/wiki/Q111180148",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-07-14"
-      },
-      {
-        "field_type": "previous_positions",
-        "value": "Member of the 16th Punjab Legislative Assembly (2022-present)",
-        "source_url": "https://www.wikidata.org/wiki/Q111180148",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-07-14"
-      },
-      {
-        "field_type": "terms_served",
-        "value": "1",
-        "source_url": "https://www.wikidata.org/wiki/Q111180148",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-07-14"
-      },
-      {
-        "field_type": "assets_total",
-        "value": "₹2,08,62,145 (~2 Crore)",
-        "source_url": "https://www.myneta.info/punjab2022/candidate.php?candidate_id=654",
-        "source_name": "MyNeta / ADR - 2022 assembly affidavit",
-        "retrieved_date": "2026-07-14",
-        "as_of": "2022 assembly election affidavit"
-      },
-      {
-        "field_type": "liabilities_total",
-        "value": "₹15,93,311 (~15 Lacs)",
-        "source_url": "https://www.myneta.info/punjab2022/candidate.php?candidate_id=654",
-        "source_name": "MyNeta / ADR - 2022 assembly affidavit",
-        "retrieved_date": "2026-07-14",
-        "as_of": "2022 assembly election affidavit"
-      },
-      {
-        "field_type": "criminal_cases_declared",
-        "value": "0",
-        "source_url": "https://www.myneta.info/punjab2022/candidate.php?candidate_id=654",
-        "source_name": "MyNeta / ADR - 2022 assembly affidavit",
-        "retrieved_date": "2026-07-14",
-        "as_of": "2022 assembly election affidavit"
-      },
-      {
-        "field_type": "education",
-        "value": "Graduate Professional",
-        "source_url": "https://www.myneta.info/punjab2022/candidate.php?candidate_id=654",
-        "source_name": "MyNeta / ADR - 2022 assembly affidavit",
-        "retrieved_date": "2026-07-14",
-        "as_of": "2022 assembly election affidavit"
-      }
-    ],
-    "active": true,
-    "generated": true,
-    "identity_source": {
-      "url": "https://en.wikipedia.org/wiki/16th_Punjab_Assembly",
-      "name": "Wikipedia - 16th Punjab Assembly (ECI results)",
-      "retrieved_date": "2026-07-14"
-    },
-    "wikidata_qid": "Q111180148",
-    "terms_served": 1,
-    "contact": {
-      "emails": [
-        "jasbirsandhu.pvs@punjab.gov.in"
-      ],
-      "source_url": "https://punjabassembly.gov.in/Members/MembersProfile?MemberID=176&AssemblyID=16",
-      "source_name": "Punjab Vidhan Sabha (official)",
-      "retrieved_date": "2026-07-17"
-    }
-  },
-  {
     "id": "anandpur-sahib-ac-pb-harjot-singh-bains",
     "name": "Harjot Singh Bains",
     "party": "Aam Aadmi Party",
@@ -258747,96 +258430,6 @@
         "jaswinderramdas.pvs@punjab.gov.in"
       ],
       "source_url": "https://punjabassembly.gov.in/Members/MembersProfile?MemberID=179&AssemblyID=16",
-      "source_name": "Punjab Vidhan Sabha (official)",
-      "retrieved_date": "2026-07-17"
-    }
-  },
-  {
-    "id": "baba-bakala-ac-pb-dalbir-singh-tong",
-    "name": "Dalbir Singh Tong",
-    "party": "Aam Aadmi Party",
-    "house": "Vidhan Sabha",
-    "state": "Punjab",
-    "stateCode": "PB",
-    "constituencyId": "ac-pb-baba-bakala",
-    "constituencyName": "Baba Bakala",
-    "constituencyType": "AC",
-    "districts": [
-      "Amritsar"
-    ],
-    "current_position": "Member of the Legislative Assembly, Punjab",
-    "is_minister": false,
-    "neutral_summary": "Dalbir Singh Tong is the Member of the Legislative Assembly (MLA) for the Baba Bakala constituency in Punjab. Current party affiliation: Aam Aadmi Party.",
-    "metrics": {},
-    "facts": [
-      {
-        "field_type": "profession",
-        "value": "politician",
-        "source_url": "https://www.wikidata.org/wiki/Q111182482",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-07-14"
-      },
-      {
-        "field_type": "previous_positions",
-        "value": "Member of the 16th Punjab Legislative Assembly (2022-present)",
-        "source_url": "https://www.wikidata.org/wiki/Q111182482",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-07-14"
-      },
-      {
-        "field_type": "terms_served",
-        "value": "1",
-        "source_url": "https://www.wikidata.org/wiki/Q111182482",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-07-14"
-      },
-      {
-        "field_type": "assets_total",
-        "value": "₹27,82,812 (~27 Lacs)",
-        "source_url": "https://www.myneta.info/punjab2022/candidate.php?candidate_id=259",
-        "source_name": "MyNeta / ADR - 2022 assembly election affidavit",
-        "retrieved_date": "2026-07-15",
-        "as_of": "2022 assembly election affidavit"
-      },
-      {
-        "field_type": "liabilities_total",
-        "value": "₹0",
-        "source_url": "https://www.myneta.info/punjab2022/candidate.php?candidate_id=259",
-        "source_name": "MyNeta / ADR - 2022 assembly election affidavit",
-        "retrieved_date": "2026-07-15",
-        "as_of": "2022 assembly election affidavit"
-      },
-      {
-        "field_type": "criminal_cases_declared",
-        "value": "1",
-        "source_url": "https://www.myneta.info/punjab2022/candidate.php?candidate_id=259",
-        "source_name": "MyNeta / ADR - 2022 assembly election affidavit",
-        "retrieved_date": "2026-07-15",
-        "as_of": "2022 assembly election affidavit"
-      },
-      {
-        "field_type": "education",
-        "value": "12th Pass",
-        "source_url": "https://www.myneta.info/punjab2022/candidate.php?candidate_id=259",
-        "source_name": "MyNeta / ADR - 2022 assembly election affidavit",
-        "retrieved_date": "2026-07-15",
-        "as_of": "2022 assembly election affidavit"
-      }
-    ],
-    "active": true,
-    "generated": true,
-    "identity_source": {
-      "url": "https://en.wikipedia.org/wiki/16th_Punjab_Assembly",
-      "name": "Wikipedia - 16th Punjab Assembly (ECI results)",
-      "retrieved_date": "2026-07-14"
-    },
-    "wikidata_qid": "Q111182482",
-    "terms_served": 1,
-    "contact": {
-      "emails": [
-        "dalbirtong.pvs@punjab.gov.in"
-      ],
-      "source_url": "https://punjabassembly.gov.in/Members/MembersProfile?MemberID=150&AssemblyID=16",
       "source_name": "Punjab Vidhan Sabha (official)",
       "retrieved_date": "2026-07-17"
     }
@@ -259583,7 +259176,7 @@
   {
     "id": "bathinda-urban-ac-pb-jagroop-singh-gill",
     "name": "Jagroop Singh Gill",
-    "party": "Aam Aadmi Party",
+    "party": "Bharatiya Janata Party",
     "house": "Vidhan Sabha",
     "state": "Punjab",
     "stateCode": "PB",
@@ -259595,7 +259188,7 @@
     ],
     "current_position": "Member of the Legislative Assembly, Punjab",
     "is_minister": false,
-    "neutral_summary": "Jagroop Singh Gill is the Member of the Legislative Assembly (MLA) for the Bathinda Urban constituency in Punjab. Current party affiliation: Aam Aadmi Party.",
+    "neutral_summary": "Jagroop Singh Gill is the Member of the Legislative Assembly (MLA) for the Bathinda Urban constituency in Punjab. Current party affiliation: Bharatiya Janata Party.",
     "metrics": {},
     "facts": [
       {
@@ -259668,7 +259261,8 @@
       "source_url": "https://punjabassembly.gov.in/Members/MembersProfile?MemberID=172&AssemblyID=16",
       "source_name": "Punjab Vidhan Sabha (official)",
       "retrieved_date": "2026-07-17"
-    }
+    },
+    "party_note": "Jagroop Singh Gill was elected from Bathinda Urban as an Aam Aadmi Party candidate, submitted his resignation from the Vidhan Sabha to the Speaker and joined the Bharatiya Janata Party on 2 December 2026 (ETV Bharat, 2 December 2026). No acceptance of the resignation had been reported."
   },
   {
     "id": "bhadaur-ac-pb-labh-singh-ugoke",
@@ -260290,96 +259884,6 @@
         "ishankkumar.pvs@punjab.gov.in"
       ],
       "source_url": "https://punjabassembly.gov.in/Members/MembersProfile?MemberID=229&AssemblyID=16",
-      "source_name": "Punjab Vidhan Sabha (official)",
-      "retrieved_date": "2026-07-17"
-    }
-  },
-  {
-    "id": "chamkaur-sahib-ac-pb-dr-charanjit-singh",
-    "name": "Dr Charanjit Singh",
-    "party": "Aam Aadmi Party",
-    "house": "Vidhan Sabha",
-    "state": "Punjab",
-    "stateCode": "PB",
-    "constituencyId": "ac-pb-chamkaur-sahib",
-    "constituencyName": "Chamkaur Sahib",
-    "constituencyType": "AC",
-    "districts": [
-      "Rupnagar"
-    ],
-    "current_position": "Member of the Legislative Assembly, Punjab",
-    "is_minister": false,
-    "neutral_summary": "Dr Charanjit Singh is the Member of the Legislative Assembly (MLA) for the Chamkaur Sahib constituency in Punjab. Current party affiliation: Aam Aadmi Party.",
-    "metrics": {},
-    "facts": [
-      {
-        "field_type": "profession",
-        "value": "politician",
-        "source_url": "https://www.wikidata.org/wiki/Q111830996",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-07-14"
-      },
-      {
-        "field_type": "previous_positions",
-        "value": "Member of the 16th Punjab Legislative Assembly (2022-present)",
-        "source_url": "https://www.wikidata.org/wiki/Q111830996",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-07-14"
-      },
-      {
-        "field_type": "terms_served",
-        "value": "1",
-        "source_url": "https://www.wikidata.org/wiki/Q111830996",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-07-14"
-      },
-      {
-        "field_type": "assets_total",
-        "value": "₹10,54,29,293 (~10 Crore)",
-        "source_url": "https://www.myneta.info/punjab2022/candidate.php?candidate_id=820",
-        "source_name": "MyNeta / ADR - 2022 assembly affidavit",
-        "retrieved_date": "2026-07-14",
-        "as_of": "2022 assembly election affidavit"
-      },
-      {
-        "field_type": "liabilities_total",
-        "value": "₹1,35,50,000 (~1 Crore)",
-        "source_url": "https://www.myneta.info/punjab2022/candidate.php?candidate_id=820",
-        "source_name": "MyNeta / ADR - 2022 assembly affidavit",
-        "retrieved_date": "2026-07-14",
-        "as_of": "2022 assembly election affidavit"
-      },
-      {
-        "field_type": "criminal_cases_declared",
-        "value": "1",
-        "source_url": "https://www.myneta.info/punjab2022/candidate.php?candidate_id=820",
-        "source_name": "MyNeta / ADR - 2022 assembly affidavit",
-        "retrieved_date": "2026-07-14",
-        "as_of": "2022 assembly election affidavit"
-      },
-      {
-        "field_type": "education",
-        "value": "Post Graduate",
-        "source_url": "https://www.myneta.info/punjab2022/candidate.php?candidate_id=820",
-        "source_name": "MyNeta / ADR - 2022 assembly affidavit",
-        "retrieved_date": "2026-07-14",
-        "as_of": "2022 assembly election affidavit"
-      }
-    ],
-    "active": true,
-    "generated": true,
-    "identity_source": {
-      "url": "https://en.wikipedia.org/wiki/16th_Punjab_Assembly",
-      "name": "Wikipedia - 16th Punjab Assembly (ECI results)",
-      "retrieved_date": "2026-07-14"
-    },
-    "wikidata_qid": "Q111830996",
-    "terms_served": 1,
-    "contact": {
-      "emails": [
-        "charanjitsingh.pvs@punjab.gov.in"
-      ],
-      "source_url": "https://punjabassembly.gov.in/Members/MembersProfile?MemberID=148&AssemblyID=16",
       "source_name": "Punjab Vidhan Sabha (official)",
       "retrieved_date": "2026-07-17"
     }
@@ -261095,96 +260599,6 @@
         "financeminister2022@gmail.com"
       ],
       "source_url": "https://punjabassembly.gov.in/Members/MembersProfile?MemberID=46&AssemblyID=16",
-      "source_name": "Punjab Vidhan Sabha (official)",
-      "retrieved_date": "2026-07-17"
-    }
-  },
-  {
-    "id": "faridkot-ac-pb-gurdit-singh-sekhon",
-    "name": "Gurdit Singh Sekhon",
-    "party": "Aam Aadmi Party",
-    "house": "Vidhan Sabha",
-    "state": "Punjab",
-    "stateCode": "PB",
-    "constituencyId": "ac-pb-faridkot",
-    "constituencyName": "Faridkot",
-    "constituencyType": "AC",
-    "districts": [
-      "Faridkot"
-    ],
-    "current_position": "Member of the Legislative Assembly, Punjab",
-    "is_minister": false,
-    "neutral_summary": "Gurdit Singh Sekhon is the Member of the Legislative Assembly (MLA) for the Faridkot constituency in Punjab. Current party affiliation: Aam Aadmi Party.",
-    "metrics": {},
-    "facts": [
-      {
-        "field_type": "profession",
-        "value": "politician",
-        "source_url": "https://www.wikidata.org/wiki/Q111214954",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-07-14"
-      },
-      {
-        "field_type": "previous_positions",
-        "value": "Member of the 16th Punjab Legislative Assembly (2022-present)",
-        "source_url": "https://www.wikidata.org/wiki/Q111214954",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-07-14"
-      },
-      {
-        "field_type": "terms_served",
-        "value": "1",
-        "source_url": "https://www.wikidata.org/wiki/Q111214954",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-07-14"
-      },
-      {
-        "field_type": "assets_total",
-        "value": "₹1,99,45,446 (~1 Crore)",
-        "source_url": "https://www.myneta.info/punjab2022/candidate.php?candidate_id=1024",
-        "source_name": "MyNeta / ADR - 2022 assembly affidavit",
-        "retrieved_date": "2026-07-14",
-        "as_of": "2022 assembly election affidavit"
-      },
-      {
-        "field_type": "liabilities_total",
-        "value": "₹3,22,600 (~3 Lacs)",
-        "source_url": "https://www.myneta.info/punjab2022/candidate.php?candidate_id=1024",
-        "source_name": "MyNeta / ADR - 2022 assembly affidavit",
-        "retrieved_date": "2026-07-14",
-        "as_of": "2022 assembly election affidavit"
-      },
-      {
-        "field_type": "criminal_cases_declared",
-        "value": "2",
-        "source_url": "https://www.myneta.info/punjab2022/candidate.php?candidate_id=1024",
-        "source_name": "MyNeta / ADR - 2022 assembly affidavit",
-        "retrieved_date": "2026-07-14",
-        "as_of": "2022 assembly election affidavit"
-      },
-      {
-        "field_type": "education",
-        "value": "10th Pass",
-        "source_url": "https://www.myneta.info/punjab2022/candidate.php?candidate_id=1024",
-        "source_name": "MyNeta / ADR - 2022 assembly affidavit",
-        "retrieved_date": "2026-07-14",
-        "as_of": "2022 assembly election affidavit"
-      }
-    ],
-    "active": true,
-    "generated": true,
-    "identity_source": {
-      "url": "https://en.wikipedia.org/wiki/16th_Punjab_Assembly",
-      "name": "Wikipedia - 16th Punjab Assembly (ECI results)",
-      "retrieved_date": "2026-07-14"
-    },
-    "wikidata_qid": "Q111214954",
-    "terms_served": 1,
-    "contact": {
-      "emails": [
-        "gurditsekhon.pvs@punjab.gov.in"
-      ],
-      "source_url": "https://punjabassembly.gov.in/Members/MembersProfile?MemberID=157&AssemblyID=16",
       "source_name": "Punjab Vidhan Sabha (official)",
       "retrieved_date": "2026-07-17"
     }
@@ -266707,98 +266121,6 @@
     }
   },
   {
-    "id": "patti-ac-pb-laljit-singh-bhullar",
-    "name": "Laljit Singh Bhullar",
-    "party": "Aam Aadmi Party",
-    "house": "Vidhan Sabha",
-    "state": "Punjab",
-    "stateCode": "PB",
-    "constituencyId": "ac-pb-patti",
-    "constituencyName": "Patti",
-    "constituencyType": "AC",
-    "districts": [
-      "Amritsar"
-    ],
-    "current_position": "Member of the Legislative Assembly, Punjab",
-    "is_minister": false,
-    "neutral_summary": "Laljit Singh Bhullar is the Member of the Legislative Assembly (MLA) for the Patti constituency in Punjab. Current party affiliation: Aam Aadmi Party.",
-    "metrics": {},
-    "facts": [
-      {
-        "field_type": "profession",
-        "value": "politician",
-        "source_url": "https://www.wikidata.org/wiki/Q111182486",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-07-14"
-      },
-      {
-        "field_type": "previous_positions",
-        "value": "Member of the 16th Punjab Legislative Assembly (2022-present)",
-        "source_url": "https://www.wikidata.org/wiki/Q111182486",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-07-14"
-      },
-      {
-        "field_type": "terms_served",
-        "value": "1",
-        "source_url": "https://www.wikidata.org/wiki/Q111182486",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-07-14"
-      },
-      {
-        "field_type": "assets_total",
-        "value": "₹6,52,90,500 (~6 Crore)",
-        "source_url": "https://www.myneta.info/punjab2022/candidate.php?candidate_id=182",
-        "source_name": "MyNeta / ADR - 2022 assembly affidavit",
-        "retrieved_date": "2026-07-14",
-        "as_of": "2022 assembly election affidavit"
-      },
-      {
-        "field_type": "liabilities_total",
-        "value": "₹63,78,000 (~63 Lacs)",
-        "source_url": "https://www.myneta.info/punjab2022/candidate.php?candidate_id=182",
-        "source_name": "MyNeta / ADR - 2022 assembly affidavit",
-        "retrieved_date": "2026-07-14",
-        "as_of": "2022 assembly election affidavit"
-      },
-      {
-        "field_type": "criminal_cases_declared",
-        "value": "3",
-        "source_url": "https://www.myneta.info/punjab2022/candidate.php?candidate_id=182",
-        "source_name": "MyNeta / ADR - 2022 assembly affidavit",
-        "retrieved_date": "2026-07-14",
-        "as_of": "2022 assembly election affidavit"
-      },
-      {
-        "field_type": "education",
-        "value": "12th Pass",
-        "source_url": "https://www.myneta.info/punjab2022/candidate.php?candidate_id=182",
-        "source_name": "MyNeta / ADR - 2022 assembly affidavit",
-        "retrieved_date": "2026-07-14",
-        "as_of": "2022 assembly election affidavit"
-      }
-    ],
-    "active": true,
-    "generated": true,
-    "identity_source": {
-      "url": "https://en.wikipedia.org/wiki/16th_Punjab_Assembly",
-      "name": "Wikipedia - 16th Punjab Assembly (ECI results)",
-      "retrieved_date": "2026-07-14"
-    },
-    "wikidata_qid": "Q111182486",
-    "photo_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Laljit%20Singh%20Bhullar.jpg?width=400",
-    "photo_license": "GODL-India · Wikimedia Commons",
-    "terms_served": 1,
-    "contact": {
-      "emails": [
-        "laljitbhullar.pvs@punjab.gov.in"
-      ],
-      "source_url": "https://punjabassembly.gov.in/Members/MembersProfile?MemberID=193&AssemblyID=16",
-      "source_name": "Punjab Vidhan Sabha (official)",
-      "retrieved_date": "2026-07-17"
-    }
-  },
-  {
     "id": "payal-ac-pb-manwinder-singh-gyaspura",
     "name": "Manwinder Singh Gyaspura",
     "party": "Aam Aadmi Party",
@@ -268934,7 +268256,7 @@
   {
     "id": "shutrana-ac-pb-kulwant-singh-bazigar",
     "name": "Kulwant Singh Bazigar",
-    "party": "Aam Aadmi Party",
+    "party": "Bharatiya Janata Party",
     "house": "Vidhan Sabha",
     "state": "Punjab",
     "stateCode": "PB",
@@ -268946,7 +268268,7 @@
     ],
     "current_position": "Member of the Legislative Assembly, Punjab",
     "is_minister": false,
-    "neutral_summary": "Kulwant Singh Bazigar is the Member of the Legislative Assembly (MLA) for the Shutrana constituency in Punjab. Current party affiliation: Aam Aadmi Party.",
+    "neutral_summary": "Kulwant Singh Bazigar is the Member of the Legislative Assembly (MLA) for the Shutrana constituency in Punjab. Current party affiliation: Bharatiya Janata Party.",
     "metrics": {},
     "facts": [
       {
@@ -269019,7 +268341,8 @@
       "source_url": "https://punjabassembly.gov.in/Members/MembersProfile?MemberID=187&AssemblyID=16",
       "source_name": "Punjab Vidhan Sabha (official)",
       "retrieved_date": "2026-07-17"
-    }
+    },
+    "party_note": "Kulwant Singh Bazigar was elected from Shutrana as an Aam Aadmi Party candidate, submitted his resignation from the Vidhan Sabha to the Speaker and joined the Bharatiya Janata Party on 2 December 2026 (ETV Bharat, 2 December 2026). No acceptance of the resignation had been reported."
   },
   {
     "id": "sri-hargobindpur-ac-pb-amarpal-singh",
@@ -269487,7 +268810,7 @@
   {
     "id": "tarn-taran-ac-pb-harmeet-singh-sandhu",
     "name": "Harmeet Singh Sandhu",
-    "party": "Aam Aadmi Party",
+    "party": "Indian National Congress",
     "house": "Vidhan Sabha",
     "state": "Punjab",
     "stateCode": "PB",
@@ -269499,7 +268822,7 @@
     ],
     "current_position": "Member of the Legislative Assembly, Punjab",
     "is_minister": false,
-    "neutral_summary": "Harmeet Singh Sandhu is the Member of the Legislative Assembly (MLA) for the Tarn Taran constituency in Punjab. Current party affiliation: Aam Aadmi Party.",
+    "neutral_summary": "Harmeet Singh Sandhu is the Member of the Legislative Assembly (MLA) for the Tarn Taran constituency in Punjab. Current party affiliation: Indian National Congress.",
     "metrics": {},
     "facts": [
       {
@@ -269572,7 +268895,8 @@
       "source_url": "https://punjabassembly.gov.in/Members/MembersProfile?MemberID=233&AssemblyID=16",
       "source_name": "Punjab Vidhan Sabha (official)",
       "retrieved_date": "2026-07-17"
-    }
+    },
+    "party_note": "Harmeet Singh Sandhu was elected from Tarn Taran as an Aam Aadmi Party candidate and joined the Indian National Congress on 21 December 2026 (ETV Bharat, 21 December 2026)."
   },
   {
     "id": "urmar-ac-pb-jasvir-singh-raja-gill",
@@ -272549,108 +271873,6 @@
     "contact": {
       "emails": [
         "drsureshdhaker@gmail.com"
-      ],
-      "source_url": "https://assembly.rajasthan.gov.in/Containers/Members/Contacts.aspx",
-      "source_name": "Rajasthan Legislative Assembly (official)",
-      "retrieved_date": "2026-07-17"
-    }
-  },
-  {
-    "id": "behror-ac-rj-jaswant-singh-yadav",
-    "name": "Jaswant Singh Yadav",
-    "party": "Bharatiya Janata Party",
-    "house": "Vidhan Sabha",
-    "state": "Rajasthan",
-    "stateCode": "RJ",
-    "constituencyId": "ac-rj-behror",
-    "constituencyName": "Behror",
-    "constituencyType": "AC",
-    "districts": [
-      "Alwar"
-    ],
-    "current_position": "Member of the Legislative Assembly, Rajasthan",
-    "is_minister": false,
-    "neutral_summary": "Jaswant Singh Yadav is the Member of the Legislative Assembly (MLA) for the Behror constituency in Rajasthan. Current party affiliation: Bharatiya Janata Party.",
-    "metrics": {},
-    "facts": [
-      {
-        "field_type": "age",
-        "value": "Born 5 August 1953 (age 72)",
-        "source_url": "https://www.wikidata.org/wiki/Q28873632",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-07-14"
-      },
-      {
-        "field_type": "profession",
-        "value": "politician",
-        "source_url": "https://www.wikidata.org/wiki/Q28873632",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-07-14"
-      },
-      {
-        "field_type": "previous_positions",
-        "value": "Member of the Rajasthan Legislative Assembly",
-        "source_url": "https://www.wikidata.org/wiki/Q28873632",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-07-14"
-      },
-      {
-        "field_type": "terms_served",
-        "value": "1",
-        "source_url": "https://www.wikidata.org/wiki/Q28873632",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-07-14"
-      },
-      {
-        "field_type": "assets_total",
-        "value": "₹11,49,11,657 (~11 Crore)",
-        "source_url": "https://www.myneta.info/rajasthan2023/candidate.php?candidate_id=98",
-        "source_name": "MyNeta / ADR - 2023 assembly election affidavit",
-        "retrieved_date": "2026-07-15",
-        "as_of": "2023 assembly election affidavit"
-      },
-      {
-        "field_type": "liabilities_total",
-        "value": "₹34,30,410 (~34 Lacs)",
-        "source_url": "https://www.myneta.info/rajasthan2023/candidate.php?candidate_id=98",
-        "source_name": "MyNeta / ADR - 2023 assembly election affidavit",
-        "retrieved_date": "2026-07-15",
-        "as_of": "2023 assembly election affidavit"
-      },
-      {
-        "field_type": "criminal_cases_declared",
-        "value": "0",
-        "source_url": "https://www.myneta.info/rajasthan2023/candidate.php?candidate_id=98",
-        "source_name": "MyNeta / ADR - 2023 assembly election affidavit",
-        "retrieved_date": "2026-07-15",
-        "as_of": "2023 assembly election affidavit"
-      },
-      {
-        "field_type": "education",
-        "value": "Graduate Professional",
-        "source_url": "https://www.myneta.info/rajasthan2023/candidate.php?candidate_id=98",
-        "source_name": "MyNeta / ADR - 2023 assembly election affidavit",
-        "retrieved_date": "2026-07-15",
-        "as_of": "2023 assembly election affidavit"
-      }
-    ],
-    "active": true,
-    "generated": true,
-    "identity_source": {
-      "url": "https://en.wikipedia.org/wiki/16th_Rajasthan_Assembly",
-      "name": "Wikipedia - 16th Rajasthan Assembly (ECI results)",
-      "retrieved_date": "2026-07-14"
-    },
-    "wikidata_qid": "Q28873632",
-    "photo_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Dr.%20Jaswant%20Singh%20ji.jpg?width=400",
-    "photo_license": "CC BY-SA 4.0 · Wikimedia Commons",
-    "terms_served": 1,
-    "contact": {
-      "emails": [
-        "dryadavjaswant@gmail.com"
-      ],
-      "phones": [
-        "01442732021"
       ],
       "source_url": "https://assembly.rajasthan.gov.in/Containers/Members/Contacts.aspx",
       "source_name": "Rajasthan Legislative Assembly (official)",
@@ -371069,85 +370291,6 @@
     }
   },
   {
-    "id": "arun-singh-rs-up",
-    "name": "Arun Singh",
-    "party": "Bharatiya Janata Party",
-    "house": "Rajya Sabha",
-    "state": "Uttar Pradesh",
-    "stateCode": "UP",
-    "constituencyId": "",
-    "constituencyName": "Rajya Sabha",
-    "constituencyType": "RS",
-    "districts": [],
-    "current_position": "Member of Parliament, Rajya Sabha",
-    "is_minister": false,
-    "neutral_summary": "Arun Singh is a Member of Parliament in the Rajya Sabha (the upper house of India's Parliament), representing Uttar Pradesh. Current party affiliation: Bharatiya Janata Party. Current term: 26-Nov-2020 to 25-Nov-2026.",
-    "metrics": {
-      "attendance_pct": 96.2,
-      "questions_asked": 3
-    },
-    "facts": [
-      {
-        "field_type": "age",
-        "value": "Born 4 April 1965 (age 61)",
-        "source_url": "https://www.wikidata.org/wiki/Q20888638",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-07-14"
-      },
-      {
-        "field_type": "profession",
-        "value": "politician",
-        "source_url": "https://www.wikidata.org/wiki/Q20888638",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-07-14"
-      },
-      {
-        "field_type": "education",
-        "value": "University of Allahabad",
-        "source_url": "https://www.wikidata.org/wiki/Q20888638",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-07-14"
-      },
-      {
-        "field_type": "attendance_pct",
-        "value": "96.2% (127 of 132 recorded sitting days)",
-        "source_url": "https://sansad.in/rs/members/attendance",
-        "source_name": "Digital Sansad - Rajya Sabha (official)",
-        "retrieved_date": "2026-10-25",
-        "as_of": "Rajya Sabha sessions 266-271"
-      },
-      {
-        "field_type": "questions_asked",
-        "value": "3",
-        "source_url": "https://sansad.in/rs/questions/questions-and-answers",
-        "source_name": "Digital Sansad - Rajya Sabha (official)",
-        "retrieved_date": "2026-10-25",
-        "as_of": "Rajya Sabha sessions 266-271"
-      }
-    ],
-    "active": true,
-    "generated": true,
-    "identity_source": {
-      "url": "https://en.wikipedia.org/wiki/List_of_current_members_of_the_Rajya_Sabha",
-      "name": "Rajya Sabha Secretariat (rajyasabha.nic.in) - current members list",
-      "retrieved_date": "2026-07-14"
-    },
-    "wikidata_qid": "Q20888638",
-    "photo_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Arun%20singh%20profile%20picture4.jpg?width=400",
-    "photo_license": "CC BY-SA 4.0 · Wikimedia Commons",
-    "contact": {
-      "emails": [
-        "arun.singhbjp@sansad.nic.in"
-      ],
-      "phones": [
-        "011-23310386"
-      ],
-      "source_url": "https://sansad.in/rs/members/biography/2437",
-      "source_name": "Digital Sansad - Rajya Sabha (official)",
-      "retrieved_date": "2026-07-17"
-    }
-  },
-  {
     "id": "baburam-nishad-rs-up",
     "name": "Baburam Nishad",
     "party": "Bharatiya Janata Party",
@@ -371206,142 +370349,6 @@
         "05282-223544"
       ],
       "source_url": "https://sansad.in/rs/members/biography/2554",
-      "source_name": "Digital Sansad - Rajya Sabha (official)",
-      "retrieved_date": "2026-07-17"
-    }
-  },
-  {
-    "id": "banwari-lal-verma-rs-up",
-    "name": "Banwari Lal Verma",
-    "party": "Bharatiya Janata Party",
-    "house": "Rajya Sabha",
-    "state": "Uttar Pradesh",
-    "stateCode": "UP",
-    "constituencyId": "",
-    "constituencyName": "Rajya Sabha",
-    "constituencyType": "RS",
-    "districts": [],
-    "current_position": "Union Minister of State",
-    "is_minister": true,
-    "neutral_summary": "Banwari Lal Verma is a Member of Parliament in the Rajya Sabha (the upper house of India's Parliament), representing Uttar Pradesh. Current party affiliation: Bharatiya Janata Party. Current term: 26-Nov-2020 to 25-Nov-2026.",
-    "metrics": {},
-    "facts": [
-      {
-        "field_type": "age",
-        "value": "Born 7 August 1961 (age 64)",
-        "source_url": "https://www.wikidata.org/wiki/Q104178808",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-07-14"
-      },
-      {
-        "field_type": "attendance_pct",
-        "value": "No register record - marked \"M\" (Minister) in the official attendance record",
-        "source_url": "https://sansad.in/rs/members/attendance",
-        "source_name": "Digital Sansad - Rajya Sabha (official)",
-        "retrieved_date": "2026-10-25",
-        "as_of": "Rajya Sabha sessions 266-271"
-      },
-      {
-        "field_type": "questions_asked",
-        "value": "Exempt - ministers answer questions in the House; only private members table them",
-        "source_url": "https://sansad.in/rs/questions/questions-and-answers",
-        "source_name": "Digital Sansad - Rajya Sabha (official)",
-        "retrieved_date": "2026-10-25",
-        "as_of": "Rajya Sabha sessions 266-271"
-      }
-    ],
-    "active": true,
-    "generated": true,
-    "identity_source": {
-      "url": "https://en.wikipedia.org/wiki/List_of_current_members_of_the_Rajya_Sabha",
-      "name": "Rajya Sabha Secretariat (rajyasabha.nic.in) - current members list",
-      "retrieved_date": "2026-07-14"
-    },
-    "wikidata_qid": "Q104178808",
-    "photo_url": "https://commons.wikimedia.org/wiki/Special:FilePath/B.%20L.%20Verma%20with%20PM%20Modi%202021%20(cropped).jpg?width=400",
-    "photo_license": "GODL-India · Wikimedia Commons",
-    "contact": {
-      "emails": [
-        "blverma.mp@sansad.nic.in"
-      ],
-      "source_url": "https://sansad.in/rs/members/biography/2491",
-      "source_name": "Digital Sansad - Rajya Sabha (official)",
-      "retrieved_date": "2026-07-17"
-    },
-    "metrics_exempt": {
-      "attendance_pct": "minister",
-      "questions_asked": "minister"
-    }
-  },
-  {
-    "id": "brij-lal-rs-up",
-    "name": "Brij Lal",
-    "party": "Bharatiya Janata Party",
-    "house": "Rajya Sabha",
-    "state": "Uttar Pradesh",
-    "stateCode": "UP",
-    "constituencyId": "",
-    "constituencyName": "Rajya Sabha",
-    "constituencyType": "RS",
-    "districts": [],
-    "current_position": "Member of Parliament, Rajya Sabha",
-    "is_minister": false,
-    "neutral_summary": "Brij Lal is a Member of Parliament in the Rajya Sabha (the upper house of India's Parliament), representing Uttar Pradesh. Current party affiliation: Bharatiya Janata Party. Current term: 26-Nov-2020 to 25-Nov-2026.",
-    "metrics": {
-      "attendance_pct": 99.2,
-      "questions_asked": 135
-    },
-    "facts": [
-      {
-        "field_type": "age",
-        "value": "Born 17 November 1954 (age 71)",
-        "source_url": "https://www.wikidata.org/wiki/Q25352246",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-07-14"
-      },
-      {
-        "field_type": "profession",
-        "value": "politician",
-        "source_url": "https://www.wikidata.org/wiki/Q25352246",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-07-14"
-      },
-      {
-        "field_type": "attendance_pct",
-        "value": "99.2% (131 of 132 recorded sitting days)",
-        "source_url": "https://sansad.in/rs/members/attendance",
-        "source_name": "Digital Sansad - Rajya Sabha (official)",
-        "retrieved_date": "2026-10-25",
-        "as_of": "Rajya Sabha sessions 266-271"
-      },
-      {
-        "field_type": "questions_asked",
-        "value": "135",
-        "source_url": "https://sansad.in/rs/questions/questions-and-answers",
-        "source_name": "Digital Sansad - Rajya Sabha (official)",
-        "retrieved_date": "2026-10-25",
-        "as_of": "Rajya Sabha sessions 266-271"
-      }
-    ],
-    "active": true,
-    "generated": true,
-    "identity_source": {
-      "url": "https://en.wikipedia.org/wiki/List_of_current_members_of_the_Rajya_Sabha",
-      "name": "Rajya Sabha Secretariat (rajyasabha.nic.in) - current members list",
-      "retrieved_date": "2026-07-14"
-    },
-    "wikidata_qid": "Q25352246",
-    "photo_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Brij%20Lal.jpg?width=400",
-    "photo_license": "CC BY-SA 4.0 · Wikimedia Commons",
-    "contact": {
-      "emails": [
-        "brijlal.mprs@sansad.nic.in"
-      ],
-      "phones": [
-        "011-23781025",
-        "011-23781026"
-      ],
-      "source_url": "https://sansad.in/rs/members/biography/2488",
       "source_name": "Digital Sansad - Rajya Sabha (official)",
       "retrieved_date": "2026-07-17"
     }
@@ -371480,73 +370487,6 @@
         "darshanasingh.76@sansad.nic.in"
       ],
       "source_url": "https://sansad.in/rs/members/biography/2553",
-      "source_name": "Digital Sansad - Rajya Sabha (official)",
-      "retrieved_date": "2026-07-17"
-    }
-  },
-  {
-    "id": "geeta-shakya-rs-up",
-    "name": "Geeta Shakya",
-    "party": "Bharatiya Janata Party",
-    "house": "Rajya Sabha",
-    "state": "Uttar Pradesh",
-    "stateCode": "UP",
-    "constituencyId": "",
-    "constituencyName": "Rajya Sabha",
-    "constituencyType": "RS",
-    "districts": [],
-    "current_position": "Member of Parliament, Rajya Sabha",
-    "is_minister": false,
-    "neutral_summary": "Geeta Shakya is a Member of Parliament in the Rajya Sabha (the upper house of India's Parliament), representing Uttar Pradesh. Current party affiliation: Bharatiya Janata Party. Current term: 26-Nov-2020 to 25-Nov-2026.",
-    "metrics": {
-      "attendance_pct": 93.2,
-      "questions_asked": 139
-    },
-    "facts": [
-      {
-        "field_type": "age",
-        "value": "Born 11 November 1969 (age 56)",
-        "source_url": "https://www.wikidata.org/wiki/Q102278684",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-07-14"
-      },
-      {
-        "field_type": "profession",
-        "value": "politician",
-        "source_url": "https://www.wikidata.org/wiki/Q102278684",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-07-14"
-      },
-      {
-        "field_type": "attendance_pct",
-        "value": "93.2% (123 of 132 recorded sitting days)",
-        "source_url": "https://sansad.in/rs/members/attendance",
-        "source_name": "Digital Sansad - Rajya Sabha (official)",
-        "retrieved_date": "2026-10-25",
-        "as_of": "Rajya Sabha sessions 266-271"
-      },
-      {
-        "field_type": "questions_asked",
-        "value": "139",
-        "source_url": "https://sansad.in/rs/questions/questions-and-answers",
-        "source_name": "Digital Sansad - Rajya Sabha (official)",
-        "retrieved_date": "2026-10-25",
-        "as_of": "Rajya Sabha sessions 266-271"
-      }
-    ],
-    "active": true,
-    "generated": true,
-    "identity_source": {
-      "url": "https://en.wikipedia.org/wiki/List_of_current_members_of_the_Rajya_Sabha",
-      "name": "Rajya Sabha Secretariat (rajyasabha.nic.in) - current members list",
-      "retrieved_date": "2026-07-14"
-    },
-    "wikidata_qid": "Q102278684",
-    "contact": {
-      "emails": [
-        "geeta.shakya@sansad.nic.in"
-      ],
-      "source_url": "https://sansad.in/rs/members/biography/2487",
       "source_name": "Digital Sansad - Rajya Sabha (official)",
       "retrieved_date": "2026-07-17"
     }
@@ -372316,94 +371256,6 @@
     }
   },
   {
-    "id": "neeraj-shekhar-rs-up",
-    "name": "Neeraj Shekhar",
-    "party": "Bharatiya Janata Party",
-    "house": "Rajya Sabha",
-    "state": "Uttar Pradesh",
-    "stateCode": "UP",
-    "constituencyId": "",
-    "constituencyName": "Rajya Sabha",
-    "constituencyType": "RS",
-    "districts": [],
-    "current_position": "Member of Parliament, Rajya Sabha",
-    "is_minister": false,
-    "neutral_summary": "Neeraj Shekhar is a Member of Parliament in the Rajya Sabha (the upper house of India's Parliament), representing Uttar Pradesh. Current party affiliation: Bharatiya Janata Party. Current term: 26-Nov-2020 to 25-Nov-2026.",
-    "metrics": {
-      "attendance_pct": 98.5,
-      "questions_asked": 163
-    },
-    "facts": [
-      {
-        "field_type": "age",
-        "value": "Born 10 November 1968 (age 57)",
-        "source_url": "https://www.wikidata.org/wiki/Q6986933",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-07-14"
-      },
-      {
-        "field_type": "profession",
-        "value": "politician",
-        "source_url": "https://www.wikidata.org/wiki/Q6986933",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-07-14"
-      },
-      {
-        "field_type": "terms_served",
-        "value": "1",
-        "source_url": "https://www.wikidata.org/wiki/Q6986933",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-07-14"
-      },
-      {
-        "field_type": "previous_positions",
-        "value": "member of Rajya Sabha (2014-2019)",
-        "source_url": "https://www.wikidata.org/wiki/Q6986933",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-07-14"
-      },
-      {
-        "field_type": "attendance_pct",
-        "value": "98.5% (130 of 132 recorded sitting days)",
-        "source_url": "https://sansad.in/rs/members/attendance",
-        "source_name": "Digital Sansad - Rajya Sabha (official)",
-        "retrieved_date": "2026-10-25",
-        "as_of": "Rajya Sabha sessions 266-271"
-      },
-      {
-        "field_type": "questions_asked",
-        "value": "163",
-        "source_url": "https://sansad.in/rs/questions/questions-and-answers",
-        "source_name": "Digital Sansad - Rajya Sabha (official)",
-        "retrieved_date": "2026-10-25",
-        "as_of": "Rajya Sabha sessions 266-271"
-      }
-    ],
-    "active": true,
-    "generated": true,
-    "identity_source": {
-      "url": "https://en.wikipedia.org/wiki/List_of_current_members_of_the_Rajya_Sabha",
-      "name": "Rajya Sabha Secretariat (rajyasabha.nic.in) - current members list",
-      "retrieved_date": "2026-07-14"
-    },
-    "wikidata_qid": "Q6986933",
-    "terms_served": 1,
-    "photo_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Neeraj%20Shekhar.jpg?width=400",
-    "photo_license": "CC BY-SA 4.0 · Wikimedia Commons",
-    "contact": {
-      "emails": [
-        "neeraj.shekhar@sansad.nic.in"
-      ],
-      "phones": [
-        "011-23092987",
-        "011-23094752"
-      ],
-      "source_url": "https://sansad.in/rs/members/biography/2297",
-      "source_name": "Digital Sansad - Rajya Sabha (official)",
-      "retrieved_date": "2026-07-17"
-    }
-  },
-  {
     "id": "radha-mohan-das-agarwal-rs-up",
     "name": "Radha Mohan Das Agarwal",
     "party": "Bharatiya Janata Party",
@@ -372505,7 +371357,7 @@
     "districts": [],
     "current_position": "Member of Parliament, Rajya Sabha",
     "is_minister": false,
-    "neutral_summary": "Ram Gopal Yadav is a Member of Parliament in the Rajya Sabha (the upper house of India's Parliament), representing Uttar Pradesh. Current party affiliation: Samajwadi Party. Current term: 26-Nov-2020 to 25-Nov-2026.",
+    "neutral_summary": "Ram Gopal Yadav is a Member of Parliament in the Rajya Sabha (the upper house of India's Parliament), representing Uttar Pradesh. Current party affiliation: Samajwadi Party. Current term: 26-Nov-2026 to 25-Nov-2032.",
     "metrics": {
       "attendance_pct": 90.9,
       "questions_asked": 0
@@ -372566,9 +371418,9 @@
     "active": true,
     "generated": true,
     "identity_source": {
-      "url": "https://en.wikipedia.org/wiki/List_of_current_members_of_the_Rajya_Sabha",
-      "name": "Rajya Sabha Secretariat (rajyasabha.nic.in) - current members list",
-      "retrieved_date": "2026-07-14"
+      "url": "https://sansad.in/api_rs/member/sitting-members?state=&party=&gender=&page=1&size=300&mpFlag=1&locale=en",
+      "name": "Digital Sansad - Rajya Sabha sitting members (official)",
+      "retrieved_date": "2026-12-31"
     },
     "wikidata_qid": "Q7288475",
     "terms_served": 1,
@@ -372583,76 +371435,6 @@
         "011-24643394"
       ],
       "source_url": "https://sansad.in/rs/members/biography/109",
-      "source_name": "Digital Sansad - Rajya Sabha (official)",
-      "retrieved_date": "2026-07-17"
-    }
-  },
-  {
-    "id": "ramji-gautam-rs-up",
-    "name": "Ramji Gautam",
-    "party": "Bahujan Samaj Party",
-    "house": "Rajya Sabha",
-    "state": "Uttar Pradesh",
-    "stateCode": "UP",
-    "constituencyId": "",
-    "constituencyName": "Rajya Sabha",
-    "constituencyType": "RS",
-    "districts": [],
-    "current_position": "Member of Parliament, Rajya Sabha",
-    "is_minister": false,
-    "neutral_summary": "Ramji Gautam is a Member of Parliament in the Rajya Sabha (the upper house of India's Parliament), representing Uttar Pradesh. Current party affiliation: Bahujan Samaj Party. Current term: 26-Nov-2020 to 25-Nov-2026.",
-    "metrics": {
-      "attendance_pct": 84.1,
-      "questions_asked": 0
-    },
-    "facts": [
-      {
-        "field_type": "age",
-        "value": "Born 1 June 1976 (age 50)",
-        "source_url": "https://www.wikidata.org/wiki/Q101094562",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-07-14"
-      },
-      {
-        "field_type": "profession",
-        "value": "politician",
-        "source_url": "https://www.wikidata.org/wiki/Q101094562",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-07-14"
-      },
-      {
-        "field_type": "attendance_pct",
-        "value": "84.1% (111 of 132 recorded sitting days)",
-        "source_url": "https://sansad.in/rs/members/attendance",
-        "source_name": "Digital Sansad - Rajya Sabha (official)",
-        "retrieved_date": "2026-10-25",
-        "as_of": "Rajya Sabha sessions 266-271"
-      },
-      {
-        "field_type": "questions_asked",
-        "value": "0",
-        "source_url": "https://sansad.in/rs/questions/questions-and-answers",
-        "source_name": "Digital Sansad - Rajya Sabha (official)",
-        "retrieved_date": "2026-10-25",
-        "as_of": "Rajya Sabha sessions 266-271"
-      }
-    ],
-    "active": true,
-    "generated": true,
-    "identity_source": {
-      "url": "https://en.wikipedia.org/wiki/List_of_current_members_of_the_Rajya_Sabha",
-      "name": "Rajya Sabha Secretariat (rajyasabha.nic.in) - current members list",
-      "retrieved_date": "2026-07-14"
-    },
-    "wikidata_qid": "Q101094562",
-    "contact": {
-      "emails": [
-        "ramji.mprs@sansad.nic.in"
-      ],
-      "phones": [
-        "011-23310418"
-      ],
-      "source_url": "https://sansad.in/rs/members/biography/2489",
       "source_name": "Digital Sansad - Rajya Sabha (official)",
       "retrieved_date": "2026-07-17"
     }
@@ -373122,83 +371904,6 @@
         "011-23073372"
       ],
       "source_url": "https://sansad.in/rs/members/biography/2351",
-      "source_name": "Digital Sansad - Rajya Sabha (official)",
-      "retrieved_date": "2026-07-17"
-    }
-  },
-  {
-    "id": "seema-dwivedi-rs-up",
-    "name": "Seema Dwivedi",
-    "party": "Bharatiya Janata Party",
-    "house": "Rajya Sabha",
-    "state": "Uttar Pradesh",
-    "stateCode": "UP",
-    "constituencyId": "",
-    "constituencyName": "Rajya Sabha",
-    "constituencyType": "RS",
-    "districts": [],
-    "current_position": "Member of Parliament, Rajya Sabha",
-    "is_minister": false,
-    "neutral_summary": "Seema Dwivedi is a Member of Parliament in the Rajya Sabha (the upper house of India's Parliament), representing Uttar Pradesh. Current party affiliation: Bharatiya Janata Party. Current term: 26-Nov-2020 to 25-Nov-2026.",
-    "metrics": {
-      "attendance_pct": 89.4,
-      "questions_asked": 33
-    },
-    "facts": [
-      {
-        "field_type": "age",
-        "value": "Born 11 March 1972 (age 54)",
-        "source_url": "https://www.wikidata.org/wiki/Q28794161",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-07-14"
-      },
-      {
-        "field_type": "profession",
-        "value": "politician",
-        "source_url": "https://www.wikidata.org/wiki/Q28794161",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-07-14"
-      },
-      {
-        "field_type": "previous_positions",
-        "value": "Member of the Uttar Pradesh Legislative Assembly",
-        "source_url": "https://www.wikidata.org/wiki/Q28794161",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-07-14"
-      },
-      {
-        "field_type": "attendance_pct",
-        "value": "89.4% (118 of 132 recorded sitting days)",
-        "source_url": "https://sansad.in/rs/members/attendance",
-        "source_name": "Digital Sansad - Rajya Sabha (official)",
-        "retrieved_date": "2026-10-25",
-        "as_of": "Rajya Sabha sessions 266-271"
-      },
-      {
-        "field_type": "questions_asked",
-        "value": "33",
-        "source_url": "https://sansad.in/rs/questions/questions-and-answers",
-        "source_name": "Digital Sansad - Rajya Sabha (official)",
-        "retrieved_date": "2026-10-25",
-        "as_of": "Rajya Sabha sessions 266-271"
-      }
-    ],
-    "active": true,
-    "generated": true,
-    "identity_source": {
-      "url": "https://en.wikipedia.org/wiki/List_of_current_members_of_the_Rajya_Sabha",
-      "name": "Rajya Sabha Secretariat (rajyasabha.nic.in) - current members list",
-      "retrieved_date": "2026-07-14"
-    },
-    "wikidata_qid": "Q28794161",
-    "contact": {
-      "emails": [
-        "seema.dwivedi@sansad.nic.in"
-      ],
-      "phones": [
-        "011-23232181"
-      ],
-      "source_url": "https://sansad.in/rs/members/biography/2490",
       "source_name": "Digital Sansad - Rajya Sabha (official)",
       "retrieved_date": "2026-07-17"
     }
@@ -385881,69 +384586,6 @@
         "011-24617477"
       ],
       "source_url": "https://sansad.in/rs/members/biography/2618",
-      "source_name": "Digital Sansad - Rajya Sabha (official)",
-      "retrieved_date": "2026-07-17"
-    }
-  },
-  {
-    "id": "naresh-bansal-rs-uk",
-    "name": "Naresh Bansal",
-    "party": "Bharatiya Janata Party",
-    "house": "Rajya Sabha",
-    "state": "Uttarakhand",
-    "stateCode": "UK",
-    "constituencyId": "",
-    "constituencyName": "Rajya Sabha",
-    "constituencyType": "RS",
-    "districts": [],
-    "current_position": "Member of Parliament, Rajya Sabha",
-    "is_minister": false,
-    "neutral_summary": "Naresh Bansal is a Member of Parliament in the Rajya Sabha (the upper house of India's Parliament), representing Uttarakhand. Current party affiliation: Bharatiya Janata Party. Current term: 26-Nov-2020 to 25-Nov-2026.",
-    "metrics": {
-      "attendance_pct": 92.4,
-      "questions_asked": 78
-    },
-    "facts": [
-      {
-        "field_type": "age",
-        "value": "Born 1 January 1955 (age 71)",
-        "source_url": "https://www.wikidata.org/wiki/Q100901313",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-07-14"
-      },
-      {
-        "field_type": "attendance_pct",
-        "value": "92.4% (122 of 132 recorded sitting days)",
-        "source_url": "https://sansad.in/rs/members/attendance",
-        "source_name": "Digital Sansad - Rajya Sabha (official)",
-        "retrieved_date": "2026-10-25",
-        "as_of": "Rajya Sabha sessions 266-271"
-      },
-      {
-        "field_type": "questions_asked",
-        "value": "78",
-        "source_url": "https://sansad.in/rs/questions/questions-and-answers",
-        "source_name": "Digital Sansad - Rajya Sabha (official)",
-        "retrieved_date": "2026-10-25",
-        "as_of": "Rajya Sabha sessions 266-271"
-      }
-    ],
-    "active": true,
-    "generated": true,
-    "identity_source": {
-      "url": "https://en.wikipedia.org/wiki/List_of_current_members_of_the_Rajya_Sabha",
-      "name": "Rajya Sabha Secretariat (rajyasabha.nic.in) - current members list",
-      "retrieved_date": "2026-07-14"
-    },
-    "wikidata_qid": "Q100901313",
-    "contact": {
-      "emails": [
-        "nareshbansal.mprs@sansad.nic.in"
-      ],
-      "phones": [
-        "011-23311433"
-      ],
-      "source_url": "https://sansad.in/rs/members/biography/2493",
       "source_name": "Digital Sansad - Rajya Sabha (official)",
       "retrieved_date": "2026-07-17"
     }
@@ -401786,105 +400428,6 @@
     }
   },
   {
-    "id": "kamarhati-ac-wb-madan-mitra",
-    "name": "Madan Mitra",
-    "party": "All India Trinamool Congress",
-    "house": "Vidhan Sabha",
-    "state": "West Bengal",
-    "stateCode": "WB",
-    "constituencyId": "ac-wb-kamarhati",
-    "constituencyName": "Kamarhati",
-    "constituencyType": "AC",
-    "districts": [
-      "North 24 Parganas"
-    ],
-    "current_position": "Member of the Legislative Assembly, West Bengal",
-    "is_minister": false,
-    "neutral_summary": "Madan Mitra is the Member of the Legislative Assembly (MLA) for the Kamarhati constituency in West Bengal. Current party affiliation: All India Trinamool Congress.",
-    "metrics": {},
-    "facts": [
-      {
-        "field_type": "age",
-        "value": "Born 3 December 1954 (age 71)",
-        "source_url": "https://www.wikidata.org/wiki/Q6726411",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-07-14"
-      },
-      {
-        "field_type": "profession",
-        "value": "actor, politician",
-        "source_url": "https://www.wikidata.org/wiki/Q6726411",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-07-14"
-      },
-      {
-        "field_type": "previous_positions",
-        "value": "Member of the 15th West Bengal Legislative Assembly",
-        "source_url": "https://www.wikidata.org/wiki/Q6726411",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-07-14"
-      },
-      {
-        "field_type": "terms_served",
-        "value": "1",
-        "source_url": "https://www.wikidata.org/wiki/Q6726411",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-07-14"
-      },
-      {
-        "field_type": "assets_total",
-        "value": "₹3,52,51,312 (~3 Crore)",
-        "source_url": "https://www.myneta.info/WestBengal2026/candidate.php?candidate_id=1668",
-        "source_name": "MyNeta / ADR - 2026 assembly affidavit",
-        "retrieved_date": "2026-07-14",
-        "as_of": "2026 assembly election affidavit"
-      },
-      {
-        "field_type": "liabilities_total",
-        "value": "₹24,99,837 (~24 Lacs)",
-        "source_url": "https://www.myneta.info/WestBengal2026/candidate.php?candidate_id=1668",
-        "source_name": "MyNeta / ADR - 2026 assembly affidavit",
-        "retrieved_date": "2026-07-14",
-        "as_of": "2026 assembly election affidavit"
-      },
-      {
-        "field_type": "criminal_cases_declared",
-        "value": "6",
-        "source_url": "https://www.myneta.info/WestBengal2026/candidate.php?candidate_id=1668",
-        "source_name": "MyNeta / ADR - 2026 assembly affidavit",
-        "retrieved_date": "2026-07-14",
-        "as_of": "2026 assembly election affidavit"
-      },
-      {
-        "field_type": "education",
-        "value": "Graduate",
-        "source_url": "https://www.myneta.info/WestBengal2026/candidate.php?candidate_id=1668",
-        "source_name": "MyNeta / ADR - 2026 assembly affidavit",
-        "retrieved_date": "2026-07-14",
-        "as_of": "2026 assembly election affidavit"
-      }
-    ],
-    "active": true,
-    "generated": true,
-    "identity_source": {
-      "url": "https://en.wikipedia.org/wiki/18th_West_Bengal_Assembly",
-      "name": "Wikipedia - 18th West Bengal Assembly (ECI results)",
-      "retrieved_date": "2026-07-14"
-    },
-    "wikidata_qid": "Q6726411",
-    "photo_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Madan%20Mitra.jpg?width=400",
-    "photo_license": "CC BY-SA 4.0 · Wikimedia Commons",
-    "terms_served": 1,
-    "contact": {
-      "emails": [
-        "madanmitra2021@gmail.com"
-      ],
-      "source_url": "https://wbla.neva.gov.in/Member/Details/417?AssemblyID=18",
-      "source_name": "West Bengal Legislative Assembly - National eVidhan Application (NeVA) portal (official)",
-      "retrieved_date": "2026-07-17"
-    }
-  },
-  {
     "id": "kandi-ac-wb-gargi-das-ghosh",
     "name": "Gargi Das Ghosh",
     "party": "Bharatiya Janata Party",
@@ -415672,117 +414215,6 @@
     }
   },
   {
-    "id": "tamluk-abhijit-gangopadhyay",
-    "name": "Abhijit Gangopadhyay",
-    "party": "Bharatiya Janata Party",
-    "house": "Lok Sabha",
-    "state": "West Bengal",
-    "stateCode": "WB",
-    "constituencyId": "pc-wb-tamluk",
-    "constituencyName": "Tamluk",
-    "constituencyType": "PC",
-    "districts": [
-      "Purba Medinipur"
-    ],
-    "current_position": "Member of Parliament, Lok Sabha",
-    "is_minister": false,
-    "neutral_summary": "Abhijit Gangopadhyay is the Member of Parliament for the Tamluk constituency in West Bengal, in the 18th Lok Sabha (elected in the 2024 Indian general election). Current party affiliation: Bharatiya Janata Party.",
-    "metrics": {
-      "attendance_pct": 87,
-      "questions_asked": 0,
-      "debates_participated": 6
-    },
-    "facts": [
-      {
-        "field_type": "age",
-        "value": "Born 1 January 1962 (age 64)",
-        "source_url": "https://www.wikidata.org/wiki/Q111662687",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-07-14"
-      },
-      {
-        "field_type": "profession",
-        "value": "judge, lawyer, politician",
-        "source_url": "https://www.wikidata.org/wiki/Q111662687",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-07-14"
-      },
-      {
-        "field_type": "terms_served",
-        "value": "1",
-        "source_url": "https://www.wikidata.org/wiki/Q111662687",
-        "source_name": "Wikidata",
-        "retrieved_date": "2026-07-14"
-      },
-      {
-        "field_type": "assets_total",
-        "value": "₹4,62,55,624 (~4 Crore)",
-        "source_url": "https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=7912",
-        "source_name": "MyNeta / ADR - 2024 election affidavit",
-        "retrieved_date": "2026-07-14",
-        "as_of": "2024 election affidavit"
-      },
-      {
-        "field_type": "liabilities_total",
-        "value": "₹50,77,654 (~50 Lacs)",
-        "source_url": "https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=7912",
-        "source_name": "MyNeta / ADR - 2024 election affidavit",
-        "retrieved_date": "2026-07-14",
-        "as_of": "2024 election affidavit"
-      },
-      {
-        "field_type": "criminal_cases_declared",
-        "value": "0",
-        "source_url": "https://www.myneta.info/LokSabha2024/candidate.php?candidate_id=7912",
-        "source_name": "MyNeta / ADR - 2024 election affidavit",
-        "retrieved_date": "2026-07-14",
-        "as_of": "2024 election affidavit"
-      },
-      {
-        "field_type": "attendance_pct",
-        "value": "87% (134 of 154 recorded sitting days signed)",
-        "source_url": "https://sansad.in/ls/members",
-        "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
-        "as_of": "18th Lok Sabha, all sessions to date"
-      },
-      {
-        "field_type": "questions_asked",
-        "value": "0",
-        "source_url": "https://sansad.in/ls/questions/questions-and-answers",
-        "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
-        "as_of": "18th Lok Sabha, all sessions to date"
-      },
-      {
-        "field_type": "debates_participated",
-        "value": "6",
-        "source_url": "https://sansad.in/ls/debates",
-        "source_name": "Digital Sansad - Lok Sabha (official)",
-        "retrieved_date": "2026-11-24",
-        "as_of": "18th Lok Sabha, all sessions to date"
-      }
-    ],
-    "active": true,
-    "generated": true,
-    "identity_source": {
-      "url": "https://en.wikipedia.org/wiki/List_of_members_of_the_18th_Lok_Sabha",
-      "name": "Election Commission of India - 2024 general election results (18th Lok Sabha members list)",
-      "retrieved_date": "2026-07-13"
-    },
-    "terms_served": 1,
-    "wikidata_qid": "Q111662687",
-    "contact": {
-      "emails": [
-        "abhijitgango.53@mpls.sansad.in",
-        "abhijitgangopadhyay53@gmail.com"
-      ],
-      "source_url": "https://sansad.in/ls/members/biography/5591",
-      "source_name": "Digital Sansad - Lok Sabha (official)",
-      "retrieved_date": "2026-07-17"
-    }
-  },
-  {
     "id": "tamluk-ac-wb-hare-krishna-bera",
     "name": "Hare Krishna Bera",
     "party": "Bharatiya Janata Party",
@@ -419267,6 +417699,336 @@
       "url": "https://www.etvbharat.com/en/state/nda-scores-two-mlc-wins-in-karnataka-leads-in-western-graduates-seat-enn26102709070",
       "name": "ETV Bharat - Karnataka MLC polls: BJP-JD(S) alliance sweeps all 4 seats (28 October 2026)",
       "retrieved_date": "2026-11-24"
+    }
+  },
+  {
+    "id": "dinesh-kumar-arya-rs-uk",
+    "name": "Dinesh Kumar Arya",
+    "party": "Bharatiya Janata Party",
+    "house": "Rajya Sabha",
+    "state": "Uttarakhand",
+    "stateCode": "UK",
+    "constituencyId": "",
+    "constituencyName": "Rajya Sabha",
+    "constituencyType": "RS",
+    "districts": [],
+    "current_position": "Member of Parliament, Rajya Sabha",
+    "is_minister": false,
+    "neutral_summary": "Dinesh Kumar Arya is a Member of Parliament in the Rajya Sabha (the upper house of India's Parliament), representing Uttarakhand. Current party affiliation: Bharatiya Janata Party. Current term: 26-Nov-2026 to 25-Nov-2032.",
+    "metrics": {},
+    "facts": [],
+    "party_note": "The Rajya Sabha roster records the term from 26 November 2026 to 25 November 2032.",
+    "active": true,
+    "generated": true,
+    "identity_source": {
+      "url": "https://sansad.in/api_rs/member/sitting-members?state=&party=&gender=&page=1&size=300&mpFlag=1&locale=en",
+      "name": "Digital Sansad - Rajya Sabha sitting members (official)",
+      "retrieved_date": "2026-12-31"
+    },
+    "contact": {
+      "emails": [
+        "dinesh[dot]ukarya[at]mprs[dot]sansad[dot]in"
+      ],
+      "source_url": "https://sansad.in/rs/members/biography/2710",
+      "source_name": "Digital Sansad - Rajya Sabha (official)",
+      "retrieved_date": "2026-12-31"
+    }
+  },
+  {
+    "id": "shruti-gangwar-rs-up",
+    "name": "Shruti Gangwar",
+    "party": "Bharatiya Janata Party",
+    "house": "Rajya Sabha",
+    "state": "Uttar Pradesh",
+    "stateCode": "UP",
+    "constituencyId": "",
+    "constituencyName": "Rajya Sabha",
+    "constituencyType": "RS",
+    "districts": [],
+    "current_position": "Member of Parliament, Rajya Sabha",
+    "is_minister": false,
+    "neutral_summary": "Shruti Gangwar is a Member of Parliament in the Rajya Sabha (the upper house of India's Parliament), representing Uttar Pradesh. Current party affiliation: Bharatiya Janata Party. Current term: 26-Nov-2026 to 25-Nov-2032.",
+    "metrics": {},
+    "facts": [],
+    "party_note": "The Rajya Sabha roster records her term from 26 November 2026 to 25 November 2032.",
+    "active": true,
+    "generated": true,
+    "identity_source": {
+      "url": "https://sansad.in/api_rs/member/sitting-members?state=&party=&gender=&page=1&size=300&mpFlag=1&locale=en",
+      "name": "Digital Sansad - Rajya Sabha sitting members (official)",
+      "retrieved_date": "2026-12-31"
+    },
+    "contact": {
+      "emails": [
+        "shruti[dot]gangwar[at]mprs[dot]sansad[dot]in"
+      ],
+      "source_url": "https://sansad.in/rs/members/biography/2717",
+      "source_name": "Digital Sansad - Rajya Sabha (official)",
+      "retrieved_date": "2026-12-31"
+    }
+  },
+  {
+    "id": "dhanraj-nathwani-rs-up",
+    "name": "Dhanraj Nathwani",
+    "party": "Samajwadi Party",
+    "house": "Rajya Sabha",
+    "state": "Uttar Pradesh",
+    "stateCode": "UP",
+    "constituencyId": "",
+    "constituencyName": "Rajya Sabha",
+    "constituencyType": "RS",
+    "districts": [],
+    "current_position": "Member of Parliament, Rajya Sabha",
+    "is_minister": false,
+    "neutral_summary": "Dhanraj Nathwani is a Member of Parliament in the Rajya Sabha (the upper house of India's Parliament), representing Uttar Pradesh. Current party affiliation: Samajwadi Party. Current term: 26-Nov-2026 to 25-Nov-2032.",
+    "metrics": {},
+    "facts": [],
+    "party_note": "The Rajya Sabha roster records the term from 26 November 2026 to 25 November 2032.",
+    "active": true,
+    "generated": true,
+    "identity_source": {
+      "url": "https://sansad.in/api_rs/member/sitting-members?state=&party=&gender=&page=1&size=300&mpFlag=1&locale=en",
+      "name": "Digital Sansad - Rajya Sabha sitting members (official)",
+      "retrieved_date": "2026-12-31"
+    },
+    "contact": {
+      "emails": [
+        "dhanraj[dot]nathwani[at]mprs[dot]sansad[dot]in"
+      ],
+      "source_url": "https://sansad.in/rs/members/biography/2709",
+      "source_name": "Digital Sansad - Rajya Sabha (official)",
+      "retrieved_date": "2026-12-31"
+    }
+  },
+  {
+    "id": "radha-kant-ojha-rs-up",
+    "name": "Radha Kant Ojha",
+    "party": "Bharatiya Janata Party",
+    "house": "Rajya Sabha",
+    "state": "Uttar Pradesh",
+    "stateCode": "UP",
+    "constituencyId": "",
+    "constituencyName": "Rajya Sabha",
+    "constituencyType": "RS",
+    "districts": [],
+    "current_position": "Member of Parliament, Rajya Sabha",
+    "is_minister": false,
+    "neutral_summary": "Radha Kant Ojha is a Member of Parliament in the Rajya Sabha (the upper house of India's Parliament), representing Uttar Pradesh. Current party affiliation: Bharatiya Janata Party. Current term: 26-Nov-2026 to 25-Nov-2032.",
+    "metrics": {},
+    "facts": [],
+    "party_note": "The Rajya Sabha roster records the term from 26 November 2026 to 25 November 2032.",
+    "active": true,
+    "generated": true,
+    "identity_source": {
+      "url": "https://sansad.in/api_rs/member/sitting-members?state=&party=&gender=&page=1&size=300&mpFlag=1&locale=en",
+      "name": "Digital Sansad - Rajya Sabha sitting members (official)",
+      "retrieved_date": "2026-12-31"
+    },
+    "contact": {
+      "emails": [
+        "radha[dot]kantojha[at]mprs[dot]sansad[dot]in"
+      ],
+      "source_url": "https://sansad.in/rs/members/biography/2708",
+      "source_name": "Digital Sansad - Rajya Sabha (official)",
+      "retrieved_date": "2026-12-31"
+    }
+  },
+  {
+    "id": "ram-prakash-pal-rs-up",
+    "name": "Ram Prakash Pal",
+    "party": "Bharatiya Janata Party",
+    "house": "Rajya Sabha",
+    "state": "Uttar Pradesh",
+    "stateCode": "UP",
+    "constituencyId": "",
+    "constituencyName": "Rajya Sabha",
+    "constituencyType": "RS",
+    "districts": [],
+    "current_position": "Member of Parliament, Rajya Sabha",
+    "is_minister": false,
+    "neutral_summary": "Ram Prakash Pal is a Member of Parliament in the Rajya Sabha (the upper house of India's Parliament), representing Uttar Pradesh. Current party affiliation: Bharatiya Janata Party. Current term: 26-Nov-2026 to 25-Nov-2032.",
+    "metrics": {},
+    "facts": [],
+    "party_note": "The Rajya Sabha roster records the term from 26 November 2026 to 25 November 2032.",
+    "active": true,
+    "generated": true,
+    "identity_source": {
+      "url": "https://sansad.in/api_rs/member/sitting-members?state=&party=&gender=&page=1&size=300&mpFlag=1&locale=en",
+      "name": "Digital Sansad - Rajya Sabha sitting members (official)",
+      "retrieved_date": "2026-12-31"
+    },
+    "contact": {
+      "emails": [
+        "ramprakash[dot]pal[at]mprs[dot]sansad[dot]in"
+      ],
+      "source_url": "https://sansad.in/rs/members/biography/2714",
+      "source_name": "Digital Sansad - Rajya Sabha (official)",
+      "retrieved_date": "2026-12-31"
+    }
+  },
+  {
+    "id": "gopi-krishna-pandey-rs-up",
+    "name": "Gopi Krishna Pandey",
+    "party": "Bharatiya Janata Party",
+    "house": "Rajya Sabha",
+    "state": "Uttar Pradesh",
+    "stateCode": "UP",
+    "constituencyId": "",
+    "constituencyName": "Rajya Sabha",
+    "constituencyType": "RS",
+    "districts": [],
+    "current_position": "Member of Parliament, Rajya Sabha",
+    "is_minister": false,
+    "neutral_summary": "Gopi Krishna Pandey is a Member of Parliament in the Rajya Sabha (the upper house of India's Parliament), representing Uttar Pradesh. Current party affiliation: Bharatiya Janata Party. Current term: 26-Nov-2026 to 25-Nov-2032.",
+    "metrics": {},
+    "facts": [],
+    "party_note": "The Rajya Sabha roster records the term from 26 November 2026 to 25 November 2032.",
+    "active": true,
+    "generated": true,
+    "identity_source": {
+      "url": "https://sansad.in/api_rs/member/sitting-members?state=&party=&gender=&page=1&size=300&mpFlag=1&locale=en",
+      "name": "Digital Sansad - Rajya Sabha sitting members (official)",
+      "retrieved_date": "2026-12-31"
+    },
+    "contact": {
+      "emails": [
+        "gopi[dot]pandey09[at]mprs[dot]sansad[dot]in"
+      ],
+      "source_url": "https://sansad.in/rs/members/biography/2711",
+      "source_name": "Digital Sansad - Rajya Sabha (official)",
+      "retrieved_date": "2026-12-31"
+    }
+  },
+  {
+    "id": "priyanka-singh-rawat-rs-up",
+    "name": "Priyanka Singh Rawat",
+    "party": "Bharatiya Janata Party",
+    "house": "Rajya Sabha",
+    "state": "Uttar Pradesh",
+    "stateCode": "UP",
+    "constituencyId": "",
+    "constituencyName": "Rajya Sabha",
+    "constituencyType": "RS",
+    "districts": [],
+    "current_position": "Member of Parliament, Rajya Sabha",
+    "is_minister": false,
+    "neutral_summary": "Priyanka Singh Rawat is a Member of Parliament in the Rajya Sabha (the upper house of India's Parliament), representing Uttar Pradesh. Current party affiliation: Bharatiya Janata Party. Current term: 26-Nov-2026 to 25-Nov-2032.",
+    "metrics": {},
+    "facts": [],
+    "party_note": "The Rajya Sabha roster records her term from 26 November 2026 to 25 November 2032.",
+    "active": true,
+    "generated": true,
+    "identity_source": {
+      "url": "https://sansad.in/api_rs/member/sitting-members?state=&party=&gender=&page=1&size=300&mpFlag=1&locale=en",
+      "name": "Digital Sansad - Rajya Sabha sitting members (official)",
+      "retrieved_date": "2026-12-31"
+    },
+    "contact": {
+      "emails": [
+        "priyanka[dot]srawat[at]mprs[dot]sansad[dot]in"
+      ],
+      "source_url": "https://sansad.in/rs/members/biography/2713",
+      "source_name": "Digital Sansad - Rajya Sabha (official)",
+      "retrieved_date": "2026-12-31"
+    }
+  },
+  {
+    "id": "dharmpal-singh-rs-up",
+    "name": "Dharmpal Singh",
+    "party": "Bharatiya Janata Party",
+    "house": "Rajya Sabha",
+    "state": "Uttar Pradesh",
+    "stateCode": "UP",
+    "constituencyId": "",
+    "constituencyName": "Rajya Sabha",
+    "constituencyType": "RS",
+    "districts": [],
+    "current_position": "Member of Parliament, Rajya Sabha",
+    "is_minister": false,
+    "neutral_summary": "Dharmpal Singh is a Member of Parliament in the Rajya Sabha (the upper house of India's Parliament), representing Uttar Pradesh. Current party affiliation: Bharatiya Janata Party. Current term: 26-Nov-2026 to 25-Nov-2032.",
+    "metrics": {},
+    "facts": [],
+    "party_note": "The Rajya Sabha roster records the term from 26 November 2026 to 25 November 2032.",
+    "active": true,
+    "generated": true,
+    "identity_source": {
+      "url": "https://sansad.in/api_rs/member/sitting-members?state=&party=&gender=&page=1&size=300&mpFlag=1&locale=en",
+      "name": "Digital Sansad - Rajya Sabha sitting members (official)",
+      "retrieved_date": "2026-12-31"
+    },
+    "contact": {
+      "emails": [
+        "dharm[dot]pal[at]mprs[dot]sansad[dot]in"
+      ],
+      "source_url": "https://sansad.in/rs/members/biography/2712",
+      "source_name": "Digital Sansad - Rajya Sabha (official)",
+      "retrieved_date": "2026-12-31"
+    }
+  },
+  {
+    "id": "ram-pratap-singh-rs-up",
+    "name": "Ram Pratap Singh",
+    "party": "Bharatiya Janata Party",
+    "house": "Rajya Sabha",
+    "state": "Uttar Pradesh",
+    "stateCode": "UP",
+    "constituencyId": "",
+    "constituencyName": "Rajya Sabha",
+    "constituencyType": "RS",
+    "districts": [],
+    "current_position": "Member of Parliament, Rajya Sabha",
+    "is_minister": false,
+    "neutral_summary": "Ram Pratap Singh is a Member of Parliament in the Rajya Sabha (the upper house of India's Parliament), representing Uttar Pradesh. Current party affiliation: Bharatiya Janata Party. Current term: 26-Nov-2026 to 25-Nov-2032.",
+    "metrics": {},
+    "facts": [],
+    "party_note": "The Rajya Sabha roster records the term from 26 November 2026 to 25 November 2032.",
+    "active": true,
+    "generated": true,
+    "identity_source": {
+      "url": "https://sansad.in/api_rs/member/sitting-members?state=&party=&gender=&page=1&size=300&mpFlag=1&locale=en",
+      "name": "Digital Sansad - Rajya Sabha sitting members (official)",
+      "retrieved_date": "2026-12-31"
+    },
+    "contact": {
+      "emails": [
+        "rp67[dot]singh[at]mprs[dot]sansad[dot]in"
+      ],
+      "source_url": "https://sansad.in/rs/members/biography/2715",
+      "source_name": "Digital Sansad - Rajya Sabha (official)",
+      "retrieved_date": "2026-12-31"
+    }
+  },
+  {
+    "id": "vidya-sagar-sonkar-rs-up",
+    "name": "Vidya Sagar Sonkar",
+    "party": "Bharatiya Janata Party",
+    "house": "Rajya Sabha",
+    "state": "Uttar Pradesh",
+    "stateCode": "UP",
+    "constituencyId": "",
+    "constituencyName": "Rajya Sabha",
+    "constituencyType": "RS",
+    "districts": [],
+    "current_position": "Member of Parliament, Rajya Sabha",
+    "is_minister": false,
+    "neutral_summary": "Vidya Sagar Sonkar is a Member of Parliament in the Rajya Sabha (the upper house of India's Parliament), representing Uttar Pradesh. Current party affiliation: Bharatiya Janata Party. Current term: 26-Nov-2026 to 25-Nov-2032.",
+    "metrics": {},
+    "facts": [],
+    "party_note": "The Rajya Sabha roster records the term from 26 November 2026 to 25 November 2032.",
+    "active": true,
+    "generated": true,
+    "identity_source": {
+      "url": "https://sansad.in/api_rs/member/sitting-members?state=&party=&gender=&page=1&size=300&mpFlag=1&locale=en",
+      "name": "Digital Sansad - Rajya Sabha sitting members (official)",
+      "retrieved_date": "2026-12-31"
+    },
+    "contact": {
+      "emails": [
+        "vs[dot]sonkar[at]mprs[dot]sansad[dot]in"
+      ],
+      "source_url": "https://sansad.in/rs/members/biography/2716",
+      "source_name": "Digital Sansad - Rajya Sabha (official)",
+      "retrieved_date": "2026-12-31"
     }
   }
 ]
