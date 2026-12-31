@@ -297,6 +297,25 @@
   },
   {
     "gov": "AS",
+    "report_no": "No. 4 of 2026",
+    "year": 2026,
+    "title": "Report No. 4 of 2026 - Audit Report on Social, Economic and General Sectors, Government of Assam",
+    "source_url": "https://cag.gov.in/uploads/download_audit_report/2026/Report-No.-4-of-2026---Audit-Report-on-Social,-Economic-and-General-Sectors,-Government-of-Assam-06b2a2e62343ed4.16681026.pdf",
+    "source_name": "Comptroller and Auditor General of India",
+    "retrieved_date": "2026-12-31"
+  },
+  {
+    "gov": "AS",
+    "report_no": "No. 5 of 2026",
+    "year": 2026,
+    "title": "Report of the Comptroller and Auditor General of India on State Revenues for the period ended March 2025 Government of Assam (Report No. 5 of 2026)",
+    "source_url": "https://cag.gov.in/uploads/download_audit_report/2025/Revenue-Report,-2024-25-(Report-No.-5-of-2026)-English-version-06b2a5aee346e61.14872314.pdf",
+    "source_name": "Comptroller and Auditor General of India",
+    "retrieved_date": "2026-12-31",
+    "as_of": "March 2025"
+  },
+  {
+    "gov": "AS",
     "report_no": "No. 1 of 2025",
     "year": 2025,
     "title": "Report No.1 of 2025- State Finances Audit Report, Government of Assam",
@@ -468,6 +487,34 @@
     "source_name": "Comptroller and Auditor General of India",
     "retrieved_date": "2026-08-07",
     "as_of": "2024-25"
+  },
+  {
+    "gov": "BR",
+    "report_no": "No. 3 of 2026",
+    "year": 2026,
+    "title": "Report No. 03 of 2026 Audit Report (Civil) on IT Audit of CFMS - Government of Bihar",
+    "source_url": "https://cag.gov.in/uploads/download_audit_report/2026/Bihar---Report-No.-03-of-20526-IT-Audit-CFMS---English-03.08.2026-signed-06b1123daddd059.96843357.pdf",
+    "source_name": "Comptroller and Auditor General of India",
+    "retrieved_date": "2026-12-31"
+  },
+  {
+    "gov": "BR",
+    "report_no": "No. 4 of 2026",
+    "year": 2026,
+    "title": "Report No. 04 of 2026 : Report of the Comptroller and Auditor General of India on State Revenues for the period ended March 2024 (Performance and compliance Audit-Revenue) Government of Bihar",
+    "source_url": "https://cag.gov.in/uploads/download_audit_report/2026/Bihar---Report-No.-04-of-2026-Reveue---English-15.09.2026-signed-(1)-06b1125f53781d8.99608668.pdf",
+    "source_name": "Comptroller and Auditor General of India",
+    "retrieved_date": "2026-12-31",
+    "as_of": "March 2024"
+  },
+  {
+    "gov": "BR",
+    "report_no": "No. 5 of 2026",
+    "year": 2026,
+    "title": "Report No. 05 of 2026 : Report of the Comptroller and Auditor General of India on Efficacy of Implementation of 74th Constitutional Amendment Act in Urban Local Bodies in Bihar",
+    "source_url": "https://cag.gov.in/uploads/download_audit_report/2026/Bihar_Report-No.-05-of-2026_Report-of-CAG-of-India-on-efficacy-of-implementation-of-74th-CAA-in-ULBs-in-Bihar---English-06b112283699598.21045337.pdf",
+    "source_name": "Comptroller and Auditor General of India",
+    "retrieved_date": "2026-12-31"
   },
   {
     "gov": "BR",
@@ -659,6 +706,16 @@
   },
   {
     "gov": "CG",
+    "report_no": "No. 6 of 2026",
+    "year": 2026,
+    "title": "Report No. 6 of 2026 - Report on Performance and Compliance Audit (Civil & Revenue) for the period ended March 2024, Government of Chhattisgarh",
+    "source_url": "https://cag.gov.in/uploads/download_audit_report/2024/Final-Report-No--6-of-2026_English-06b212f923d9e04.47365479.pdf",
+    "source_name": "Comptroller and Auditor General of India",
+    "retrieved_date": "2026-12-31",
+    "as_of": "March 2024"
+  },
+  {
+    "gov": "CG",
     "report_no": "No. 7 of 2026",
     "year": 2026,
     "title": "Report on Local Bodies for the period ended March 2023 - Government of Chhattisgarh",
@@ -795,6 +852,25 @@
     "source_name": "Comptroller and Auditor General of India",
     "retrieved_date": "2026-08-19",
     "as_of": "2024-25"
+  },
+  {
+    "gov": "DL",
+    "report_no": "No. 3 of 2026",
+    "year": 2026,
+    "title": "PA on Disaster Management in Delhi (Report 3 of 2026)",
+    "source_url": "https://cag.gov.in/uploads/download_audit_report/2026/GNCTD_Report-No.-3-of-2026-PA-on-DM-in-Delhi---English-PDF-A-06b2a60e509da89.20856060.pdf",
+    "source_name": "Comptroller and Auditor General of India",
+    "retrieved_date": "2026-12-31"
+  },
+  {
+    "gov": "DL",
+    "report_no": "No. 4 of 2026",
+    "year": 2026,
+    "title": "Report of the CAG for the year ended 31 March 2024 (Report No. 4 of 2026)",
+    "source_url": "https://cag.gov.in/uploads/download_audit_report/2024/Report-No.-4-of-2026_CA-Civil-Delhi---English-PDF-A-06b2a675ce60764.43232750.pdf",
+    "source_name": "Comptroller and Auditor General of India",
+    "retrieved_date": "2026-12-31",
+    "as_of": "31 March 2024"
   },
   {
     "gov": "DL",
@@ -1331,6 +1407,36 @@
     "source_name": "Comptroller and Auditor General of India",
     "retrieved_date": "2026-08-07",
     "as_of": "2005-06 to 2009-10"
+  },
+  {
+    "gov": "HP",
+    "report_no": "No. 1 of 2026",
+    "year": 2026,
+    "title": "Report of the Comptroller and Auditor General of India for the period ended March 2023 Government of Himachal Pradesh Report No. 1 of 2026 (Composite Audit Report)",
+    "source_url": "https://cag.gov.in/uploads/download_audit_report/2023/Himachal_Report-No.-1-of-2026_CAR-2022-23_English-06b0e5c2c3f44d2.35485905.pdf",
+    "source_name": "Comptroller and Auditor General of India",
+    "retrieved_date": "2026-12-31",
+    "as_of": "March 2023"
+  },
+  {
+    "gov": "HP",
+    "report_no": "No. 2 of 2026",
+    "year": 2026,
+    "title": "Report of the Comptroller and Auditor General of India on State Finances for the year 2024-25 Government of Himachal Pradesh Report No. 2 of 2026 (State Finances Audit Report)",
+    "source_url": "https://cag.gov.in/uploads/download_audit_report/2024/HP-Report-No.-2-of-2026-SFAR-2024-25-English-06b0e6d398e14f2.27402000.pdf",
+    "source_name": "Comptroller and Auditor General of India",
+    "retrieved_date": "2026-12-31",
+    "as_of": "2024-25"
+  },
+  {
+    "gov": "HP",
+    "report_no": "No. 3 of 2026",
+    "year": 2026,
+    "title": "Report of the Comptroller and Auditor General of India for the period ended March 2024 Government of Himachal Pradesh Report No. 3 of 2026 (Compliance Audit Report)",
+    "source_url": "https://cag.gov.in/uploads/download_audit_report/2026/H-06b3208dc679454.07858902.pdf",
+    "source_name": "Comptroller and Auditor General of India",
+    "retrieved_date": "2026-12-31",
+    "as_of": "March 2024"
   },
   {
     "gov": "HP",
@@ -2021,6 +2127,15 @@
   },
   {
     "gov": "KA",
+    "report_no": "No. 5 of 2026",
+    "year": 2026,
+    "title": "Report of the Comptroller and Auditor General of India on Provision of water supply and sewerage facilities to 110 villages by Bengaluru Water Supply and Sewerage Board - Government of Karnataka Report No. 5 of 2026 (Performance Audit - Civil)",
+    "source_url": "https://cag.gov.in/uploads/download_audit_report/2026/Report-No.-5-of-2026-PA-on-BWSSB--English-06b1bc1d18c6f27.69060645.pdf",
+    "source_name": "Comptroller and Auditor General of India",
+    "retrieved_date": "2026-12-31"
+  },
+  {
+    "gov": "KA",
     "report_no": "No. 2 of 2025",
     "year": 2025,
     "title": "Performance Audit on Welfare of Building and Other Construction Workers in Karnataka",
@@ -2557,6 +2672,25 @@
   },
   {
     "gov": "KL",
+    "report_no": "No. 4 of 2026",
+    "year": 2026,
+    "title": "Report No. 4 of 2026 - Report of the Comptroller and Auditor General of India on Local Self-Government Institutions for the period ended March 2024",
+    "source_url": "https://cag.gov.in/uploads/download_audit_report/2026/AR-LSGIs-2024_KERALA_Print-version-25.09.2026---signed-version-(1)-06b07b692a720f2.34432161.pdf",
+    "source_name": "Comptroller and Auditor General of India",
+    "retrieved_date": "2026-12-31",
+    "as_of": "March 2024"
+  },
+  {
+    "gov": "KL",
+    "report_no": "No. 5 of 2026",
+    "year": 2026,
+    "title": "Report No. 5 of the year 2026 - Report of the Comptroller and Auditor General of India on Procurement of Paddy and Supply Chain Management of Rice in Public Distribution System",
+    "source_url": "https://cag.gov.in/uploads/download_audit_report/2026/PA-on-Paddy-(English)----REPORT-NO-5-OF-2026-06b1a65b5709265.03368625.pdf",
+    "source_name": "Comptroller and Auditor General of India",
+    "retrieved_date": "2026-12-31"
+  },
+  {
+    "gov": "KL",
     "report_no": "No. 1 of 2025",
     "year": 2025,
     "title": "Report No. 1 of 2025 - Audit Report on State Public Sector Enterprises for the period ended March 2023, Government of Kerala",
@@ -2943,6 +3077,24 @@
     "source_name": "Comptroller and Auditor General of India",
     "retrieved_date": "2026-08-19",
     "as_of": "March 2024"
+  },
+  {
+    "gov": "MH",
+    "report_no": "No. 5 of 2026",
+    "year": 2026,
+    "title": "Government of Maharashtra Report No. 5 of 2026",
+    "source_url": "https://cag.gov.in/uploads/download_audit_report/2026/Mumbai---Report-No.-5-of-2026_LBAR-2024_Marathi--English_hyperlinked-06b24f6c2cb80a0.16351686.pdf",
+    "source_name": "Comptroller and Auditor General of India",
+    "retrieved_date": "2026-12-31"
+  },
+  {
+    "gov": "MH",
+    "report_no": "No. 6 of 2026",
+    "year": 2026,
+    "title": "Government of Maharashtra Report No. 6 of 2026",
+    "source_url": "https://cag.gov.in/uploads/download_audit_report/2026/Mumbai---Report-No.-6-of-2026-ASF_Marathi-&-English_hyperlinked-06b24f730559b71.87320220.pdf",
+    "source_name": "Comptroller and Auditor General of India",
+    "retrieved_date": "2026-12-31"
   },
   {
     "gov": "MH",
@@ -3971,6 +4123,26 @@
   },
   {
     "gov": "OD",
+    "report_no": "No. 1 of 2026",
+    "year": 2026,
+    "title": "Report of the Comptroller and Auditor General of India for the period ended March 2023 Government of Odisha Report No. 1 of 2026 (Performance & Compliance - Revenue)",
+    "source_url": "https://cag.gov.in/uploads/download_audit_report/2026/Revenue-2022-23-English-01-2026-06b17d9c7ce5d65.97032644.pdf",
+    "source_name": "Comptroller and Auditor General of India",
+    "retrieved_date": "2026-12-31",
+    "as_of": "March 2023"
+  },
+  {
+    "gov": "OD",
+    "report_no": "No. 2 of 2026",
+    "year": 2026,
+    "title": "Report of the CAG of India on SSCA of “Development of Tourism in Coastal Zone in Odisha” and “Functioning of State Transport Authority and Regional Transport Offices in Odisha” for the year ended 31 March 2024 (Report No.2 of 2026)",
+    "source_url": "https://cag.gov.in/uploads/download_audit_report/2026/Report-No.-2-of-the-year-2026-06aba7a63d868e8.58890919-06b2a804d0889f4.47549090.pdf",
+    "source_name": "Comptroller and Auditor General of India",
+    "retrieved_date": "2026-12-31",
+    "as_of": "31 March 2024"
+  },
+  {
+    "gov": "OD",
     "report_no": "No. 3 of 2026",
     "year": 2026,
     "title": "Report of the Comptroller and Auditor General of India on State Finances for the year 2024-25, Government of Odisha Report No. 3 of 2026",
@@ -3978,6 +4150,46 @@
     "source_name": "Comptroller and Auditor General of India",
     "retrieved_date": "2026-08-19",
     "as_of": "2024-25"
+  },
+  {
+    "gov": "OD",
+    "report_no": "No. 4 of 2026",
+    "year": 2026,
+    "title": "Report of the Comptroller and Auditor General of India for the period ended March 2023 on Local Bodies, Government of Odisha, Report No. 4 of 2026 (Local Government)",
+    "source_url": "https://cag.gov.in/uploads/download_audit_report/2026/Odisha_LBAR_2023_English-06b17e2ff115694.39535670.pdf",
+    "source_name": "Comptroller and Auditor General of India",
+    "retrieved_date": "2026-12-31",
+    "as_of": "March 2023"
+  },
+  {
+    "gov": "OD",
+    "report_no": "No. 5 of 2026",
+    "year": 2026,
+    "title": "Report of the Comptroller and Auditor General of India for the period ended March 2024 Government of Odisha Report No. 5 of 2026 (Performance & Compliance - civil)",
+    "source_url": "https://cag.gov.in/uploads/download_audit_report/2026/CAG_Report_2023_24_English_05_2026-06b17de8fc831e5.45891757.pdf",
+    "source_name": "Comptroller and Auditor General of India",
+    "retrieved_date": "2026-12-31",
+    "as_of": "March 2024"
+  },
+  {
+    "gov": "OD",
+    "report_no": "No. 6 of 2026",
+    "year": 2026,
+    "title": "Report of the Comptroller and Auditor General of India (Compliance Audit) for the year ended 31 March 2024 (Report No. 6 of the Year 2026)",
+    "source_url": "https://cag.gov.in/uploads/download_audit_report/2026/Report-No.-6-of-the-year-2026_CA-06aba7baa65bd66.86063563-06b2a7efe747703.47238035.pdf",
+    "source_name": "Comptroller and Auditor General of India",
+    "retrieved_date": "2026-12-31",
+    "as_of": "31 March 2024"
+  },
+  {
+    "gov": "OD",
+    "report_no": "No. 7 of 2026",
+    "year": 2026,
+    "title": "Audit Report of the C&AG on Performance Audit of Implementation of Pradhan Mantri Khanij Kshetra Kalyan Yojana including functioning of District Mineral Foundations in Odisha for the year ended March 2024, Government of Odisha (Report no. 7 of the year 2026)",
+    "source_url": "https://cag.gov.in/uploads/download_audit_report/2026/Report-No.-7-of-the-year-2026_PMKKKY-06aba7c29ed78b2.53467972-06b2a7c8ac85555.83142565.pdf",
+    "source_name": "Comptroller and Auditor General of India",
+    "retrieved_date": "2026-12-31",
+    "as_of": "March 2024"
   },
   {
     "gov": "OD",
@@ -5625,6 +5837,15 @@
   },
   {
     "gov": "UN",
+    "report_no": "No. 4 of 2026",
+    "year": 2026,
+    "title": "Report of the Comptroller and Auditor General of India on Green India Mission Union Government Ministry of Environment, Forest and Climate Change Report No. 4 of 2026 (Performance Audit)",
+    "source_url": "https://cag.gov.in/uploads/download_audit_report/2026/Report-No.-4-of-2026,-Union-Government-06b3343d173f932.98029655.pdf",
+    "source_name": "Comptroller and Auditor General of India",
+    "retrieved_date": "2026-12-31"
+  },
+  {
+    "gov": "UN",
     "report_no": "No. 5 of 2026",
     "year": 2026,
     "title": "Compliance Audit Report on Finance and Communication, Union Government (Year ended 31 March 2024)",
@@ -5702,6 +5923,15 @@
   },
   {
     "gov": "UN",
+    "report_no": "No. 12 of 2026",
+    "year": 2026,
+    "title": "Report No 12 of 2026 - Performance Audit Report on ‘Capacity expansion of Hydro CPSEs namely NHPC, SJVN, THDC, NTPC and NEEPCO’",
+    "source_url": "https://cag.gov.in/uploads/download_audit_report/2026/Report-12-of-2026---Englishpdf-06b124e79a22155.54497052.pdf",
+    "source_name": "Comptroller and Auditor General of India",
+    "retrieved_date": "2026-12-31"
+  },
+  {
+    "gov": "UN",
     "report_no": "No. 14 of 2026",
     "year": 2026,
     "title": "Report of the Comptroller and Auditor General of India for the period ended March 2024, Report No. 14 of 2026- Union Government (Railways) (Compliance Audit)",
@@ -5727,6 +5957,16 @@
     "source_url": "https://cag.gov.in/uploads/download_audit_report/2026/17-of-2026-Eng-06a82a8d2895718.95052747.pdf",
     "source_name": "Comptroller and Auditor General of India",
     "retrieved_date": "2026-08-19",
+    "as_of": "March 2024"
+  },
+  {
+    "gov": "UN",
+    "report_no": "No. 17 of 2026",
+    "year": 2026,
+    "title": "Report of the Comptroller and Auditor General of India for the year ended March 2024 Union Government Scientific and Environmental Ministries/Departments Report No. 17 of 2026 (Compliance Audit)",
+    "source_url": "https://cag.gov.in/uploads/download_audit_report/2026/EnglishAR17of26-06b334c16f35644.10936045.pdf",
+    "source_name": "Comptroller and Auditor General of India",
+    "retrieved_date": "2026-12-31",
     "as_of": "March 2024"
   },
   {
@@ -5852,6 +6092,16 @@
     "source_url": "https://cag.gov.in/uploads/download_audit_report/2026/Report%20No.%2032%20of%202026%20-%20English_With%20Date%20Stamp.pdf",
     "source_name": "Comptroller and Auditor General of India",
     "retrieved_date": "2026-11-24"
+  },
+  {
+    "gov": "UN",
+    "report_no": "No. 35 of 2026",
+    "year": 2026,
+    "title": "Report of the Comptroller and Auditor General of India for the year ended 31 March 2025 Union Government Finance and Communication Report No. 35 of 2026 (Compliance Audit)",
+    "source_url": "https://cag.gov.in/uploads/download_audit_report/2026/ReportNo35of2026-06b1b926a55dcb9.64772332.pdf",
+    "source_name": "Comptroller and Auditor General of India",
+    "retrieved_date": "2026-12-31",
+    "as_of": "31 March 2025"
   },
   {
     "gov": "UN",
@@ -8589,6 +8839,53 @@
     "source_name": "Comptroller and Auditor General of India",
     "retrieved_date": "2026-08-07",
     "as_of": "2006-07 to 2008-09"
+  },
+  {
+    "gov": "UP",
+    "report_no": "No. 1 of 2026",
+    "year": 2026,
+    "title": "Report No. 1 of the year 2026 (Performance & Compliance Audit-Civil)",
+    "source_url": "https://cag.gov.in/uploads/download_audit_report/2026/UP_CAR-Civil_Report-No.-1-of-2026_English---28-04-2026-signed-06b23806893edd4.28564468.pdf",
+    "source_name": "Comptroller and Auditor General of India",
+    "retrieved_date": "2026-12-31"
+  },
+  {
+    "gov": "UP",
+    "report_no": "No. 2 of 2026",
+    "year": 2026,
+    "title": "State Finances Audit Report of the Comptroller and Auditor General of India for the year ended 31 March 2025 (Report No. 02 of the Year 2026)",
+    "source_url": "https://cag.gov.in/uploads/download_audit_report/2025/UP_Report-No.-2-of-2026-SFAR-2024-25-English-06b29049fdd87d8.28977889.pdf",
+    "source_name": "Comptroller and Auditor General of India",
+    "retrieved_date": "2026-12-31",
+    "as_of": "31 March 2025"
+  },
+  {
+    "gov": "UP",
+    "report_no": "No. 3 of 2026",
+    "year": 2026,
+    "title": "Performance Audit (Civil) Report No. 3 of 2026: Implementation of the Mahatma Gandhi National Rural Employment Guarantee Act",
+    "source_url": "https://cag.gov.in/uploads/download_audit_report/2026/UP_Report-No.-3-of-2026---MGNREGA---English-29.06.2026-signed-06b2381be87f9f6.17706789.pdf",
+    "source_name": "Comptroller and Auditor General of India",
+    "retrieved_date": "2026-12-31"
+  },
+  {
+    "gov": "UP",
+    "report_no": "No. 4 of 2026",
+    "year": 2026,
+    "title": "Performance Audit Report No. 04 of the year 2026 (Civil): Jal Jeevan Mission",
+    "source_url": "https://cag.gov.in/uploads/download_audit_report/2026/UP_Report-No.-4-of-2026---PA-on-JJM---English-21.07.2026-signed-06b23ae7a31c385.55036530.pdf",
+    "source_name": "Comptroller and Auditor General of India",
+    "retrieved_date": "2026-12-31"
+  },
+  {
+    "gov": "UP",
+    "report_no": "No. 5 of 2026",
+    "year": 2026,
+    "title": "Compliance Audit Report of the Comptroller and Auditor General of India on Revenue and civil for the period ended 31 March 2024 (Report No. 5 of the Year 2026)",
+    "source_url": "https://cag.gov.in/uploads/download_audit_report/2026/UP_Report-No.-5-of-2026-Revenue-Civil_English-06b2909cc1ac929.54092599.pdf",
+    "source_name": "Comptroller and Auditor General of India",
+    "retrieved_date": "2026-12-31",
+    "as_of": "31 March 2024"
   },
   {
     "gov": "UP",

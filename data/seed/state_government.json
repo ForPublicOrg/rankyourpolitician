@@ -3559,7 +3559,7 @@
     "stateCode": "JH",
     "state": "Jharkhand",
     "governmentStatus": "elected",
-    "asOf": "as of 28 September 2026 (Cabinet Minister Sudivya Kumar died on 6 September 2026; his three departments were assigned to the Chief Minister on 20 September 2026, and his berth and the berth vacant since Ramdas Soren's death remain unfilled)",
+    "asOf": "as of 31 December 2026 (Cabinet Minister Deepak Birua died on 18 December 2026 and no reallocation of his Revenue, Registration and Land Reforms and Transport portfolios has been reported; Cabinet Minister Sudivya Kumar died on 6 September 2026 and his three departments were assigned to the Chief Minister on 20 September 2026; the berth vacant since Ramdas Soren's death also remains unfilled)",
     "confidence": "high",
     "governor": {
       "name": "Santosh Kumar Gangwar",
@@ -3610,23 +3610,6 @@
         "retrieved_date": "2026-07-14",
         "as_of": "as of mid-2026 (verified against sources reflecting May-July 2026; one cabinet slot vacant since Ramdas Soren's death on 15 Aug 2025)",
         "politicianId": "chhatarpur-ac-jh-radha-krishna-kishore"
-      },
-      {
-        "id": "deepak-birua-jh",
-        "stateCode": "JH",
-        "state": "Jharkhand",
-        "rank": "Cabinet",
-        "name": "Deepak Birua",
-        "party": "Jharkhand Mukti Morcha",
-        "portfolios": [
-          "Revenue, Registration and Land Reforms",
-          "Transport"
-        ],
-        "source_url": "https://cm.jharkhand.gov.in/ministers-portfolio",
-        "source_name": "cm.jharkhand.gov.in",
-        "retrieved_date": "2026-07-14",
-        "as_of": "as of mid-2026 (verified against sources reflecting May-July 2026; one cabinet slot vacant since Ramdas Soren's death on 15 Aug 2025)",
-        "politicianId": "chaibasa-ac-jh-deepak-birua"
       },
       {
         "id": "chamra-linda-jh",
@@ -3758,7 +3741,8 @@
       "https://en.wikipedia.org/wiki/Ramdas_Soren",
       "https://observenow.com/2025/08/jharkhand-cm-assumes-education-portfolio-after-ministers-demise/",
       "https://newsonair.gov.in/jharkhand-cm-hemant-soren-allots-portfolios-to-ministers-in-his-new-cabinet/",
-      "https://www.business-standard.com/politics/jharkhand-cabinet-expansion-11-mlas-from-jmm-cong-rjd-become-ministers-124120500584_1.html"
+      "https://www.business-standard.com/politics/jharkhand-cabinet-expansion-11-mlas-from-jmm-cong-rjd-become-ministers-124120500584_1.html",
+      "https://www.etvbharat.com/en/state/jharkhand-transport-minister-deepak-birua-passes-away-enn26121803726"
     ]
   },
   {
@@ -7525,23 +7509,6 @@
         "politicianId": "bhoa-ac-pb-lal-chand-kataruchakk"
       },
       {
-        "id": "laljit-singh-bhullar-pb",
-        "stateCode": "PB",
-        "state": "Punjab",
-        "rank": "Cabinet",
-        "name": "Laljit Singh Bhullar",
-        "party": "Aam Aadmi Party",
-        "portfolios": [
-          "Transport",
-          "Jails"
-        ],
-        "source_url": "https://en.wikipedia.org/wiki/Mann_ministry",
-        "source_name": "en.wikipedia.org",
-        "retrieved_date": "2026-07-14",
-        "as_of": "as of July 2026 (portfolios reflect the 11 May 2026 post-arrest reallocation; CM, ministry and Sanjeev Arora's no-portfolio status independently reconfirmed for July 2026)",
-        "politicianId": "patti-ac-pb-laljit-singh-bhullar"
-      },
-      {
         "id": "harjot-singh-bains-pb",
         "stateCode": "PB",
         "state": "Punjab",
@@ -7711,7 +7678,8 @@
       "https://www.tribuneindia.com/news/punjab/punjab-minister-sanjeev-arora-moves-high-court-for-regular-bail-in-money-laundering-case/",
       "http://www.rozanaspokesman.com/news/punjab/030726/punjab-cabinet-under-leadership-of-cm-bhagwant-singh-mann-waives-gov.html",
       "https://punjabrajbhavan.gov.in/home/governor",
-      "https://en.wikipedia.org/wiki/List_of_governors_of_Punjab,_India"
+      "https://en.wikipedia.org/wiki/List_of_governors_of_Punjab,_India",
+      "https://www.tribuneindia.com/news/punjab/laljit-bhullar-spent-9-months-in-jail-lost-aap-ticket-political-setback-as-patti-mla-dies-by-suicide/"
     ]
   },
   {
